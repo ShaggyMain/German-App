@@ -56,7 +56,8 @@ ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 # Tests of the running application live in apps/client/tests and need `flet test`.
-testpaths = ["tests"]
+# Tests of the installer live in tests/installer and need a build for Windows.
+testpaths = ["tests/unit", "tests/integration"]
 pythonpath = ["apps/client", "tools"]
 addopts = "-ra"
 asyncio_default_fixture_loop_scope = "function"

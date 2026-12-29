@@ -96,3 +96,11 @@ def test_names_that_decide_where_the_data_is_stored() -> None:
         "company": "ShaggyMain",
         "product": "Trasa",
     }
+
+
+def test_the_installer_updates_the_application_it_installed_before() -> None:
+    """With another name Windows would show a second Trasa next to the old one."""
+    script = (ROOT / "apps/client/installer.iss").read_text(encoding="utf-8").splitlines()
+
+    assert f"AppId={CLIENT['tool']['flet']['bundle_id']}" in script
+    assert f'#define AppExe "{CLIENT["tool"]["flet"]["artifact"]}.exe"' in script

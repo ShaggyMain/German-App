@@ -1,4 +1,5 @@
-# Builds the APK and the Windows version. A tag also publishes them in Releases.
+# Builds the APK and the installer for Windows. To publish them in Releases, tick the box
+# in Actions > Build > Run workflow, or push a tag with the version (v0.1.0).
 # Needs two secrets made by tools/create_signing_key.py (instructions: docs/spike.md).
 name: Build
 
@@ -6,6 +7,11 @@ on:
   push:
     tags: ["v*"]
   workflow_dispatch:
+    inputs:
+      publish:
+        description: Opublikuj wydanie do pobrania
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -19,34 +25,39 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     outputs:
-      name: ${{ steps.check.outputs.name }}
+      tag: ${{ steps.check.outputs.tag }}
     steps:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - id: check
-        name: Check the tag and the signing key
+        name: Check the version and the signing key
         env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISH: ${{ inputs.publish }}
           KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
           PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
-          version=$(python3 -c 'import tomllib; print(tomllib.load(open("apps/client/pyproject.toml", "rb"))["project"]["version"])')
-          if [ "$GITHUB_REF_TYPE" = tag ] && [ "$GITHUB_REF_NAME" != "v$version" ]; then
-            echo "::error::Tag $GITHUB_REF_NAME nie zgadza się z wersją $version w apps/client/pyproject.toml."
-            exit 1
+          stop() { echo "::error::$1"; exit 1; }
+          tag=v$(python3 -c 'import tomllib; print(tomllib.load(open("apps/client/pyproject.toml", "rb"))["project"]["version"])')
+          if [ "$GITHUB_REF_TYPE" = tag ] && [ "$GITHUB_REF_NAME" != "$tag" ]; then
+            stop "Tag $GITHUB_REF_NAME nie zgadza się z wersją ${tag#v} w apps/client/pyproject.toml."
+          fi
+          if [ "$PUBLISH" = true ] && [ "$GITHUB_REF" != refs/heads/main ]; then
+            stop "Wydanie powstaje tylko z gałęzi main."
+          fi
+          if [ "$PUBLISH" = true ] && gh release view "$tag" > /dev/null 2>&1; then
+            stop "Wersja ${tag#v} jest już wydana. Podnieś numer w plikach pyproject.toml."
           fi
           if [ -z "$KEYSTORE" ] || [ -z "$PASSWORD" ]; then
-            echo "::error::Brakuje klucza podpisu w GitHub Secrets. Instrukcja: docs/spike.md."
-            exit 1
+            stop "Brakuje klucza podpisu w GitHub Secrets. Instrukcja: docs/spike.md."
           fi
-          echo "name=trasa-$version-$GITHUB_RUN_NUMBER" >> "$GITHUB_OUTPUT"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
 
   android:
     needs: prepare
     runs-on: ubuntu-24.04
     timeout-minutes: 60
-    env:
-      APK: ${{ needs.prepare.outputs.name }}.apk
     steps:
       - uses: actions/checkout@v7
         with:
@@ -68,14 +79,13 @@ jobs:
           --yes --skip-flutter-doctor --log-format github
       - name: Refuse an APK signed with the test key
         run: |
-          mv apps/client/build/apk/trasa.apk "$APK"
           apksigner=$(printf '%s\n' "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
-          "$apksigner" verify --print-certs "$APK" > signature.txt
+          "$apksigner" verify --print-certs apps/client/build/apk/trasa.apk > signature.txt
           cat signature.txt
           grep --quiet 'certificate DN:.*CN=Trasa' signature.txt
       - uses: actions/upload-artifact@v7
         with:
-          path: ${{ env.APK }}
+          path: apps/client/build/apk/trasa.apk
           archive: false
           if-no-files-found: error
           retention-days: 14
@@ -84,8 +94,6 @@ jobs:
     needs: prepare
     runs-on: windows-2025
     timeout-minutes: 60
-    env:
-      ZIP: ${{ needs.prepare.outputs.name }}-windows.zip
     steps:
       - uses: actions/checkout@v7
         with:
@@ -95,16 +103,19 @@ jobs:
       - run: >
           uv run flet build windows apps/client --build-number $env:GITHUB_RUN_NUMBER
           --yes --skip-flutter-doctor --log-format github
-      - run: Compress-Archive -Path apps/client/build/windows/* -DestinationPath $env:ZIP
+      - run: iscc /Q apps/client/installer.iss
+      - name: Install, update and remove the application
+        env:
+          TRASA_SETUP: apps/client/build/installer/trasa-setup.exe
+        run: uv run pytest tests/installer
       - uses: actions/upload-artifact@v7
         with:
-          path: ${{ env.ZIP }}
+          path: apps/client/build/installer/trasa-setup.exe
           archive: false
           if-no-files-found: error
           retention-days: 14
 
   release:
-    if: github.ref_type == 'tag'
     needs: [prepare, android, windows]
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -115,15 +126,23 @@ jobs:
         with:
           path: files
           merge-multiple: true
-          skip-decompress: true # the Windows version stays one ZIP file
+          skip-decompress: true # both artifacts are single files, not archives
+      - name: Count the SHA-256 sums
+        working-directory: files
+        run: sha256sum trasa.apk trasa-setup.exe | tee SHA256SUMS.txt
       - name: Publish the release when all files are in place
+        if: inputs.publish || github.ref_type == 'tag'
         working-directory: files
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          NAME: ${{ needs.prepare.outputs.name }}
+          TAG: ${{ needs.prepare.outputs.tag }}
+          NOTES: |
+            - **Telefon z Androidem:** pobierz `trasa.apk` i otwórz pobrany plik.
+            - **Komputer z Windows:** pobierz `trasa-setup.exe` i uruchom go.
+
+            Co aplikacja już potrafi i co zrobić z ostrzeżeniami systemu, opisuje [README](${{ github.server_url }}/${{ github.repository }}/blob/${{ needs.prepare.outputs.tag }}/README.md#instalacja).
         run: |
-          sha256sum "$NAME.apk" "$NAME-windows.zip" > SHA256SUMS.txt
-          gh release create "$GITHUB_REF_NAME" --draft --verify-tag --generate-notes \
-            --title "Trasa ${GITHUB_REF_NAME#v}" "$NAME.apk" "$NAME-windows.zip" SHA256SUMS.txt
-          gh release edit "$GITHUB_REF_NAME" --draft=false
+          gh release create "$TAG" --draft --target "$GITHUB_SHA" --title "Trasa ${TAG#v}" \
+            --notes "$NOTES" --generate-notes trasa.apk trasa-setup.exe SHA256SUMS.txt
+          gh release edit "$TAG" --draft=false
