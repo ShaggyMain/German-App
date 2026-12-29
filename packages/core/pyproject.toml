@@ -1,0 +1,14 @@
+[project]
+name = "trasa-core"
+version = "0.1.0"
+description = "Domain logic of Trasa: standard library only, no SQL, network or Flet"
+requires-python = "==3.13.*"
+dependencies = []
+
+# hatchling, because uv_build has no wheel for Android and the APK build needs one.
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["trasa_core"]

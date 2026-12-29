@@ -1,0 +1,129 @@
+# Builds the APK and the Windows version. A tag also publishes them in Releases.
+# Needs two secrets made by tools/create_signing_key.py (instructions: docs/spike.md).
+name: Build
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUTF8: "1"
+  FLUTTER_SUPPRESS_ANALYTICS: "true"
+
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      name: ${{ steps.check.outputs.name }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - id: check
+        name: Check the tag and the signing key
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          version=$(python3 -c 'import tomllib; print(tomllib.load(open("apps/client/pyproject.toml", "rb"))["project"]["version"])')
+          if [ "$GITHUB_REF_TYPE" = tag ] && [ "$GITHUB_REF_NAME" != "v$version" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME nie zgadza się z wersją $version w apps/client/pyproject.toml."
+            exit 1
+          fi
+          if [ -z "$KEYSTORE" ] || [ -z "$PASSWORD" ]; then
+            echo "::error::Brakuje klucza podpisu w GitHub Secrets. Instrukcja: docs/spike.md."
+            exit 1
+          fi
+          echo "name=trasa-$version-$GITHUB_RUN_NUMBER" >> "$GITHUB_OUTPUT"
+
+  android:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      APK: ${{ needs.prepare.outputs.name }}.apk
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: pipx install uv==0.14.0
+      - run: uv sync --locked
+      - name: Restore the signing key
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: base64 --decode <<< "$KEYSTORE" > "$RUNNER_TEMP/trasa.p12"
+      - name: Build the APK
+        env:
+          FLET_ANDROID_SIGNING_KEY_STORE: ${{ runner.temp }}/trasa.p12
+          FLET_ANDROID_SIGNING_KEY_STORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          FLET_ANDROID_SIGNING_KEY_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          FLET_ANDROID_SIGNING_KEY_ALIAS: trasa
+        run: >
+          uv run flet build apk apps/client --arch arm64-v8a --build-number "$GITHUB_RUN_NUMBER"
+          --yes --skip-flutter-doctor --log-format github
+      - name: Refuse an APK signed with the test key
+        run: |
+          mv apps/client/build/apk/trasa.apk "$APK"
+          apksigner=$(printf '%s\n' "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          "$apksigner" verify --print-certs "$APK" > signature.txt
+          cat signature.txt
+          grep --quiet 'certificate DN:.*CN=Trasa' signature.txt
+      - uses: actions/upload-artifact@v7
+        with:
+          path: ${{ env.APK }}
+          archive: false
+          if-no-files-found: error
+          retention-days: 14
+
+  windows:
+    needs: prepare
+    runs-on: windows-2025
+    timeout-minutes: 60
+    env:
+      ZIP: ${{ needs.prepare.outputs.name }}-windows.zip
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: pipx install uv==0.14.0
+      - run: uv sync --locked
+      - run: >
+          uv run flet build windows apps/client --build-number $env:GITHUB_RUN_NUMBER
+          --yes --skip-flutter-doctor --log-format github
+      - run: Compress-Archive -Path apps/client/build/windows/* -DestinationPath $env:ZIP
+      - uses: actions/upload-artifact@v7
+        with:
+          path: ${{ env.ZIP }}
+          archive: false
+          if-no-files-found: error
+          retention-days: 14
+
+  release:
+    if: github.ref_type == 'tag'
+    needs: [prepare, android, windows]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          path: files
+          merge-multiple: true
+          skip-decompress: true # the Windows version stays one ZIP file
+      - name: Publish the release when all files are in place
+        working-directory: files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NAME: ${{ needs.prepare.outputs.name }}
+        run: |
+          sha256sum "$NAME.apk" "$NAME-windows.zip" > SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" --draft --verify-tag --generate-notes \
+            --title "Trasa ${GITHUB_REF_NAME#v}" "$NAME.apk" "$NAME-windows.zip" SHA256SUMS.txt
+          gh release edit "$GITHUB_REF_NAME" --draft=false

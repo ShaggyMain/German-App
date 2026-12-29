@@ -1,0 +1,62 @@
+# Workspace root: shared tools and settings. The application itself is in apps/client.
+[project]
+name = "trasa"
+version = "0.1.0"
+description = "Aplikacja do nauki niemieckiego na Androida i Windows"
+readme = "README.md"
+license = "MIT"
+requires-python = "==3.13.*"
+dependencies = ["trasa-client", "trasa-core", "trasa-storage"]
+
+[dependency-groups]
+dev = [
+  "cryptography==51.0.1", # certificate for tools/probe_server.py
+  "flet[cli,desktop,test]==1.2.2",
+  "mypy==2.5.0",
+  "pytest==9.2.0",
+  "ruff==0.17.8",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["apps/*", "packages/*"]
+
+[tool.uv.sources]
+trasa-client = { workspace = true }
+trasa-core = { workspace = true }
+trasa-storage = { workspace = true }
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+# DTZ: every datetime carries a time zone. S608: SQL is never built from strings.
+select = ["E", "F", "W", "I", "N", "UP", "B", "A", "C4", "DTZ", "PTH", "RET", "RUF", "SIM", "S608"]
+# Polish texts use these characters on purpose.
+allowed-confusables = ["–", "’"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["probes", "screens", "trasa_core", "trasa_storage"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+files = ["apps/client", "packages", "tools"]
+exclude = ["/build/", "/tests/"]
+mypy_path = ["apps/client", "packages/core", "packages/storage", "tools"]
+explicit_package_bases = true
+
+[[tool.mypy.overrides]]
+# These libraries come without type information.
+module = ["flet_audio.*", "flet_audio_recorder.*", "sherpa_onnx.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+# Tests of the running application live in apps/client/tests and need `flet test`.
+testpaths = ["tests"]
+pythonpath = ["apps/client", "tools"]
+addopts = "-ra"
+asyncio_default_fixture_loop_scope = "function"

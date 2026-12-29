@@ -1,0 +1,52 @@
+[project]
+name = "trasa-client"
+version = "0.1.0"
+description = "Aplikacja Trasa na Androida i Windows"
+# `flet build` bundles the highest Python that matches, so the version is exact.
+requires-python = "==3.13.*"
+# `flet build` reads this list, not uv.lock, so versions are exact here (docs/adr/009).
+dependencies = [
+  "flet==1.2.2",
+  "flet-audio==1.2.2",
+  "flet-audio-recorder==1.2.2",
+  "sherpa-onnx==2.0.1",
+  "trasa-core",
+  "trasa-storage",
+  "zeroconf==0.154.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+trasa-core = { workspace = true }
+trasa-storage = { workspace = true }
+
+[tool.flet]
+# bundle_id (Android) and company + product (Windows) decide where the data is stored.
+# After a change the application starts with an empty database.
+org = "io.github.shaggymain"
+bundle_id = "io.github.shaggymain.trasa"
+company = "ShaggyMain"
+product = "Trasa"
+artifact = "trasa"
+copyright = "Copyright (c) 2026 ShaggyMain"
+permissions = ["microphone"]
+
+[tool.flet.app]
+exclude = ["tests"]
+
+[tool.flet.dev_packages]
+trasa-core = "../../packages/core"
+trasa-storage = "../../packages/storage"
+
+[tool.flet.android]
+# With 36 the INTERNET permission is enough to reach the computer (docs/SPEC.md, 10.5).
+target_sdk_version = 36
+
+[tool.pytest.ini_options]
+# Settings for `flet test`, which builds the application and drives it like a person.
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["../../tools"]
