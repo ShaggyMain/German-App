@@ -1,0 +1,4426 @@
+{
+ "format": "trasa-seed-1",
+ "level": "A1",
+ "license": "własne materiały projektu",
+ "note": "Zaimportować w etapie 4. Hasła i przykłady wymagają weryfikacji walidatorem.",
+ "lessons": [
+  {
+   "id": "a1-01",
+   "title_pl": "Powitania i przedstawianie się",
+   "words": [
+    {
+     "de": "hallo",
+     "pl": "cześć",
+     "form": null,
+     "example_de": "Hallo, ich bin Anna."
+    },
+    {
+     "de": "guten Morgen",
+     "pl": "dzień dobry (rano)",
+     "form": null,
+     "example_de": "Guten Morgen, Herr Braun!"
+    },
+    {
+     "de": "guten Tag",
+     "pl": "dzień dobry (w ciągu dnia)",
+     "form": null,
+     "example_de": "Guten Tag, Frau Klein."
+    },
+    {
+     "de": "guten Abend",
+     "pl": "dobry wieczór",
+     "form": null,
+     "example_de": "Guten Abend, wie geht es Ihnen?"
+    },
+    {
+     "de": "gute Nacht",
+     "pl": "dobranoc",
+     "form": null,
+     "example_de": "Gute Nacht, bis morgen!"
+    },
+    {
+     "de": "auf Wiedersehen",
+     "pl": "do widzenia",
+     "form": null,
+     "example_de": "Auf Wiedersehen, Frau Klein!"
+    },
+    {
+     "de": "tschüss",
+     "pl": "na razie (pożegnanie)",
+     "form": null,
+     "example_de": "Tschüss, bis später!"
+    },
+    {
+     "de": "bitte",
+     "pl": "proszę",
+     "form": null,
+     "example_de": "Einen Kaffee, bitte."
+    },
+    {
+     "de": "danke",
+     "pl": "dziękuję",
+     "form": null,
+     "example_de": "Danke, gut."
+    },
+    {
+     "de": "Entschuldigung",
+     "pl": "przepraszam",
+     "form": null,
+     "example_de": "Entschuldigung, wie heißen Sie?"
+    },
+    {
+     "de": "der Name",
+     "pl": "nazwisko, imię",
+     "form": "die Namen",
+     "example_de": "Mein Name ist Müller."
+    },
+    {
+     "de": "der Herr",
+     "pl": "pan",
+     "form": "die Herren",
+     "example_de": "Das ist Herr Braun."
+    },
+    {
+     "de": "die Frau",
+     "pl": "pani, kobieta",
+     "form": "die Frauen",
+     "example_de": "Die Frau heißt Anna."
+    },
+    {
+     "de": "heißen",
+     "pl": "nazywać się",
+     "form": "er heißt",
+     "example_de": "Ich heiße Michał."
+    },
+    {
+     "de": "sein",
+     "pl": "być",
+     "form": "er ist",
+     "example_de": "Ich bin neu hier."
+    },
+    {
+     "de": "kommen",
+     "pl": "przychodzić, pochodzić",
+     "form": "er kommt",
+     "example_de": "Ich komme aus Polen."
+    },
+    {
+     "de": "wer",
+     "pl": "kto",
+     "form": null,
+     "example_de": "Wer ist das?"
+    },
+    {
+     "de": "wie",
+     "pl": "jak",
+     "form": null,
+     "example_de": "Wie heißt du?"
+    },
+    {
+     "de": "und",
+     "pl": "i",
+     "form": null,
+     "example_de": "Ich bin Tom, und du?"
+    },
+    {
+     "de": "ja",
+     "pl": "tak",
+     "form": null,
+     "example_de": "Ja, das bin ich."
+    },
+    {
+     "de": "nein",
+     "pl": "nie (odpowiedź na pytanie)",
+     "form": null,
+     "example_de": "Nein, ich heiße Peter."
+    }
+   ],
+   "grammar": {
+    "title_pl": "Ich, du, Sie: jak się przedstawić",
+    "paragraphs": [
+     "Czasownik zmienia końcówkę zależnie od osoby. Bezokolicznik kończy się na **-en**: heiß**en**, komm**en**.",
+     "Do znajomych mówisz **du**, do obcych i w pracy **Sie** (zawsze wielką literą, także do jednej osoby).",
+     "Rzeczowniki zawsze piszesz wielką literą: der **N**ame, die **F**rau."
+    ],
+    "table": [
+     [
+      "ich heiße",
+      "ich komme",
+      "ich bin"
+     ],
+     [
+      "du heißt",
+      "du kommst",
+      "du bist"
+     ],
+     [
+      "er/sie heißt",
+      "er/sie kommt",
+      "er/sie ist"
+     ],
+     [
+      "Sie heißen",
+      "Sie kommen",
+      "Sie sind"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "Ich ___ Michał.",
+     "answers": [
+      "heiße"
+     ],
+     "hint_pl": "heißen"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wie ___ du?",
+     "answers": [
+      "heißt"
+     ],
+     "hint_pl": "heißen"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Woher ___ Sie, Frau Klein?",
+     "answers": [
+      "kommen"
+     ],
+     "hint_pl": "kommen"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich ___ aus Polen.",
+     "options": [
+      "komme",
+      "kommst",
+      "kommen"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ heißen Sie?",
+     "options": [
+      "Wie",
+      "Wer",
+      "Wo"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ ist das? – Das ist Herr Braun.",
+     "options": [
+      "Wer",
+      "Wie",
+      "Woher"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Es ist 8 Uhr rano. Mówisz:",
+     "options": [
+      "Guten Morgen",
+      "Guten Abend",
+      "Gute Nacht"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Das ___ Anna.",
+     "answers": [
+      "ist"
+     ],
+     "hint_pl": "sein"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich ___ neu hier.",
+     "answers": [
+      "bin"
+     ],
+     "hint_pl": "sein"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Wie heißen Sie?",
+     "translation_pl": "Jak się pan/pani nazywa?"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Ich komme aus Polen.",
+     "translation_pl": "Pochodzę z Polski."
+    }
+   ]
+  },
+  {
+   "id": "a1-02",
+   "title_pl": "Liczby, wiek i dane osobowe",
+   "words": [
+    {
+     "de": "eins",
+     "pl": "jeden",
+     "form": null,
+     "example_de": "Eins, zwei, drei!"
+    },
+    {
+     "de": "zwei",
+     "pl": "dwa",
+     "form": null,
+     "example_de": "Ich habe zwei Kinder."
+    },
+    {
+     "de": "drei",
+     "pl": "trzy",
+     "form": null,
+     "example_de": "Drei Kaffee, bitte."
+    },
+    {
+     "de": "vier",
+     "pl": "cztery",
+     "form": null,
+     "example_de": "Wir sind vier Personen."
+    },
+    {
+     "de": "fünf",
+     "pl": "pięć",
+     "form": null,
+     "example_de": "Es ist fünf Uhr."
+    },
+    {
+     "de": "sechs",
+     "pl": "sześć",
+     "form": null,
+     "example_de": "Der Bus kommt um sechs."
+    },
+    {
+     "de": "sieben",
+     "pl": "siedem",
+     "form": null,
+     "example_de": "Die Woche hat sieben Tage."
+    },
+    {
+     "de": "acht",
+     "pl": "osiem",
+     "form": null,
+     "example_de": "Ich arbeite acht Stunden."
+    },
+    {
+     "de": "neun",
+     "pl": "dziewięć",
+     "form": null,
+     "example_de": "Meine Tochter ist neun."
+    },
+    {
+     "de": "zehn",
+     "pl": "dziesięć",
+     "form": null,
+     "example_de": "Das kostet zehn Euro."
+    },
+    {
+     "de": "elf",
+     "pl": "jedenaście",
+     "form": null,
+     "example_de": "Es ist elf Uhr."
+    },
+    {
+     "de": "zwölf",
+     "pl": "dwanaście",
+     "form": null,
+     "example_de": "Ein Jahr hat zwölf Monate."
+    },
+    {
+     "de": "zwanzig",
+     "pl": "dwadzieścia",
+     "form": null,
+     "example_de": "Ich bin zwanzig Jahre alt."
+    },
+    {
+     "de": "hundert",
+     "pl": "sto",
+     "form": null,
+     "example_de": "Das kostet hundert Euro."
+    },
+    {
+     "de": "die Zahl",
+     "pl": "liczba",
+     "form": "die Zahlen",
+     "example_de": "Die Zahl ist groß."
+    },
+    {
+     "de": "das Jahr",
+     "pl": "rok",
+     "form": "die Jahre",
+     "example_de": "Ich bin dreißig Jahre alt."
+    },
+    {
+     "de": "alt",
+     "pl": "stary",
+     "form": null,
+     "example_de": "Wie alt bist du?"
+    },
+    {
+     "de": "die Adresse",
+     "pl": "adres",
+     "form": "die Adressen",
+     "example_de": "Wie ist Ihre Adresse?"
+    },
+    {
+     "de": "die Straße",
+     "pl": "ulica",
+     "form": "die Straßen",
+     "example_de": "Die Straße heißt Hauptstraße."
+    },
+    {
+     "de": "die Telefonnummer",
+     "pl": "numer telefonu",
+     "form": "die Telefonnummern",
+     "example_de": "Meine Telefonnummer ist neu."
+    },
+    {
+     "de": "wohnen",
+     "pl": "mieszkać",
+     "form": "er wohnt",
+     "example_de": "Ich wohne in Warschau."
+    },
+    {
+     "de": "haben",
+     "pl": "mieć",
+     "form": "er hat",
+     "example_de": "Hast du ein Handy?"
+    }
+   ],
+   "grammar": {
+    "title_pl": "Sein i haben oraz liczby powyżej 20",
+    "paragraphs": [
+     "**Sein** (być) i **haben** (mieć) są nieregularne i potrzebne w każdym zdaniu, także później w czasie przeszłym.",
+     "Od 21 do 99 najpierw mówisz jedności, potem dziesiątki: 21 = ein**und**zwanzig, 45 = fünf**und**vierzig.",
+     "Wiek podajesz z „być”, nie z „mieć”: Ich **bin** 30 Jahre alt."
+    ],
+    "table": [
+     [
+      "ich bin",
+      "ich habe"
+     ],
+     [
+      "du bist",
+      "du hast"
+     ],
+     [
+      "er/sie/es ist",
+      "er/sie/es hat"
+     ],
+     [
+      "wir sind",
+      "wir haben"
+     ],
+     [
+      "ihr seid",
+      "ihr habt"
+     ],
+     [
+      "sie/Sie sind",
+      "sie/Sie haben"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "Ich ___ 30 Jahre alt.",
+     "answers": [
+      "bin"
+     ],
+     "hint_pl": "sein czy haben?"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wie alt ___ du?",
+     "answers": [
+      "bist"
+     ],
+     "hint_pl": "sein"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir ___ zwei Kinder.",
+     "answers": [
+      "haben"
+     ],
+     "hint_pl": "haben"
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ du ein Handy?",
+     "answers": [
+      "Hast"
+     ],
+     "hint_pl": "haben"
+    },
+    {
+     "kind": "choice",
+     "prompt": "45 to",
+     "options": [
+      "fünfundvierzig",
+      "vierundfünfzig",
+      "vierzigfünf"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "21 to",
+     "options": [
+      "einundzwanzig",
+      "zwanzigeins",
+      "zweiundzwanzig"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ihr ___ sehr nett.",
+     "options": [
+      "seid",
+      "sind",
+      "ist"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er ___ in Berlin.",
+     "options": [
+      "wohnt",
+      "wohnst",
+      "wohnen"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Anna ___ 28 Jahre alt.",
+     "answers": [
+      "ist"
+     ],
+     "hint_pl": "sein"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Wie ist Ihre Telefonnummer?",
+     "translation_pl": "Jaki jest pana/pani numer telefonu?"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Ich wohne in Warschau.",
+     "translation_pl": "Mieszkam w Warszawie."
+    }
+   ]
+  },
+  {
+   "id": "a1-03",
+   "title_pl": "Kraje i języki",
+   "words": [
+    {
+     "de": "das Land",
+     "pl": "kraj",
+     "form": "die Länder",
+     "example_de": "Deutschland ist ein großes Land."
+    },
+    {
+     "de": "die Stadt",
+     "pl": "miasto",
+     "form": "die Städte",
+     "example_de": "Warschau ist eine große Stadt."
+    },
+    {
+     "de": "Polen",
+     "pl": "Polska",
+     "form": null,
+     "example_de": "Ich komme aus Polen."
+    },
+    {
+     "de": "Deutschland",
+     "pl": "Niemcy (kraj)",
+     "form": null,
+     "example_de": "Sie wohnt in Deutschland."
+    },
+    {
+     "de": "die Schweiz",
+     "pl": "Szwajcaria",
+     "form": null,
+     "example_de": "Er arbeitet in der Schweiz."
+    },
+    {
+     "de": "Österreich",
+     "pl": "Austria",
+     "form": null,
+     "example_de": "Wien liegt in Österreich."
+    },
+    {
+     "de": "die Sprache",
+     "pl": "język (mowa)",
+     "form": "die Sprachen",
+     "example_de": "Deutsch ist eine schöne Sprache."
+    },
+    {
+     "de": "Deutsch",
+     "pl": "język niemiecki",
+     "form": null,
+     "example_de": "Ich lerne Deutsch."
+    },
+    {
+     "de": "Polnisch",
+     "pl": "język polski",
+     "form": null,
+     "example_de": "Sprechen Sie Polnisch?"
+    },
+    {
+     "de": "Englisch",
+     "pl": "język angielski",
+     "form": null,
+     "example_de": "Mein Englisch ist gut."
+    },
+    {
+     "de": "sprechen",
+     "pl": "mówić",
+     "form": "er spricht",
+     "example_de": "Ich spreche gut Englisch."
+    },
+    {
+     "de": "lernen",
+     "pl": "uczyć się",
+     "form": "er lernt",
+     "example_de": "Wir lernen Deutsch."
+    },
+    {
+     "de": "verstehen",
+     "pl": "rozumieć",
+     "form": "er versteht",
+     "example_de": "Ich verstehe Sie nicht."
+    },
+    {
+     "de": "wo",
+     "pl": "gdzie",
+     "form": null,
+     "example_de": "Wo wohnst du?"
+    },
+    {
+     "de": "woher",
+     "pl": "skąd",
+     "form": null,
+     "example_de": "Woher kommen Sie?"
+    },
+    {
+     "de": "aus",
+     "pl": "z (skąd)",
+     "form": null,
+     "example_de": "Sie kommt aus Berlin."
+    },
+    {
+     "de": "in",
+     "pl": "w",
+     "form": null,
+     "example_de": "Ich wohne in Polen."
+    },
+    {
+     "de": "nicht",
+     "pl": "nie (przeczenie w zdaniu)",
+     "form": null,
+     "example_de": "Ich verstehe das nicht."
+    },
+    {
+     "de": "ein bisschen",
+     "pl": "trochę",
+     "form": null,
+     "example_de": "Ich spreche ein bisschen Deutsch."
+    },
+    {
+     "de": "gut",
+     "pl": "dobrze, dobry",
+     "form": null,
+     "example_de": "Du sprichst gut Deutsch."
+    },
+    {
+     "de": "langsam",
+     "pl": "wolno, powoli",
+     "form": null,
+     "example_de": "Bitte sprechen Sie langsam."
+    }
+   ],
+   "grammar": {
+    "title_pl": "Czasowniki regularne i pytania",
+    "paragraphs": [
+     "Od bezokolicznika odcinasz **-en** i dodajesz końcówkę: lern- + e, st, t, en, t, en.",
+     "W zdaniu oznajmującym czasownik stoi zawsze na **drugim miejscu**: Ich **lerne** Deutsch.",
+     "W pytaniu ze słówkiem (wo, woher, wie, wer) czasownik też jest drugi. W pytaniu na tak/nie jest **pierwszy**: **Sprechen** Sie Polnisch?"
+    ],
+    "table": [
+     [
+      "ich lerne",
+      "wir lernen"
+     ],
+     [
+      "du lernst",
+      "ihr lernt"
+     ],
+     [
+      "er/sie/es lernt",
+      "sie/Sie lernen"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "Wir ___ Deutsch.",
+     "answers": [
+      "lernen"
+     ],
+     "hint_pl": "lernen"
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ du Deutsch?",
+     "answers": [
+      "Lernst"
+     ],
+     "hint_pl": "lernen"
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ kommen Sie? – Aus Polen.",
+     "options": [
+      "Woher",
+      "Wo",
+      "Wie"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ wohnst du? – In Berlin.",
+     "options": [
+      "Wo",
+      "Woher",
+      "Wer"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Er ___ gut Englisch.",
+     "answers": [
+      "spricht"
+     ],
+     "hint_pl": "sprechen"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich verstehe das ___.",
+     "options": [
+      "nicht",
+      "nein",
+      "kein"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ihr ___ Polnisch.",
+     "options": [
+      "lernt",
+      "lernst",
+      "lernen"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich komme ___ Polen.",
+     "answers": [
+      "aus"
+     ],
+     "hint_pl": "z"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Sprechen Sie Englisch?",
+     "translation_pl": "Czy mówi pan/pani po angielsku?"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Woher kommst du?",
+     "translation_pl": "Skąd pochodzisz?"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Ich spreche ein bisschen Deutsch.",
+     "translation_pl": "Mówię trochę po niemiecku."
+    }
+   ]
+  },
+  {
+   "id": "a1-04",
+   "title_pl": "Rodzina",
+   "words": [
+    {
+     "de": "die Familie",
+     "pl": "rodzina",
+     "form": "die Familien",
+     "example_de": "Meine Familie ist groß."
+    },
+    {
+     "de": "der Vater",
+     "pl": "ojciec",
+     "form": "die Väter",
+     "example_de": "Mein Vater heißt Jan."
+    },
+    {
+     "de": "die Mutter",
+     "pl": "matka",
+     "form": "die Mütter",
+     "example_de": "Meine Mutter wohnt in Polen."
+    },
+    {
+     "de": "die Eltern",
+     "pl": "rodzice",
+     "form": "tylko liczba mnoga",
+     "example_de": "Meine Eltern sind alt."
+    },
+    {
+     "de": "der Bruder",
+     "pl": "brat",
+     "form": "die Brüder",
+     "example_de": "Mein Bruder ist 25."
+    },
+    {
+     "de": "die Schwester",
+     "pl": "siostra",
+     "form": "die Schwestern",
+     "example_de": "Ich habe eine Schwester."
+    },
+    {
+     "de": "die Geschwister",
+     "pl": "rodzeństwo",
+     "form": "tylko liczba mnoga",
+     "example_de": "Hast du Geschwister?"
+    },
+    {
+     "de": "der Sohn",
+     "pl": "syn",
+     "form": "die Söhne",
+     "example_de": "Unser Sohn lernt Englisch."
+    },
+    {
+     "de": "die Tochter",
+     "pl": "córka",
+     "form": "die Töchter",
+     "example_de": "Seine Tochter ist fünf."
+    },
+    {
+     "de": "das Kind",
+     "pl": "dziecko",
+     "form": "die Kinder",
+     "example_de": "Das Kind ist klein."
+    },
+    {
+     "de": "der Mann",
+     "pl": "mężczyzna, mąż",
+     "form": "die Männer",
+     "example_de": "Ihr Mann heißt Paul."
+    },
+    {
+     "de": "der Großvater",
+     "pl": "dziadek",
+     "form": "die Großväter",
+     "example_de": "Mein Großvater ist 80."
+    },
+    {
+     "de": "die Großmutter",
+     "pl": "babcia",
+     "form": "die Großmütter",
+     "example_de": "Ihre Großmutter kommt aus Wien."
+    },
+    {
+     "de": "der Freund",
+     "pl": "przyjaciel, kolega",
+     "form": "die Freunde",
+     "example_de": "Das ist mein Freund Tom."
+    },
+    {
+     "de": "die Freundin",
+     "pl": "przyjaciółka, koleżanka",
+     "form": "die Freundinnen",
+     "example_de": "Meine Freundin heißt Eva."
+    },
+    {
+     "de": "verheiratet",
+     "pl": "żonaty, zamężna",
+     "form": null,
+     "example_de": "Sind Sie verheiratet?"
+    },
+    {
+     "de": "ledig",
+     "pl": "stanu wolnego",
+     "form": null,
+     "example_de": "Ich bin ledig."
+    },
+    {
+     "de": "klein",
+     "pl": "mały",
+     "form": null,
+     "example_de": "Meine Familie ist klein."
+    },
+    {
+     "de": "groß",
+     "pl": "duży, wysoki",
+     "form": null,
+     "example_de": "Mein Bruder ist groß."
+    },
+    {
+     "de": "jung",
+     "pl": "młody",
+     "form": null,
+     "example_de": "Die Mutter ist noch jung."
+    }
+   ],
+   "grammar": {
+    "title_pl": "Mein, dein, sein, ihr: czyj?",
+    "paragraphs": [
+     "Zaimek dzierżawczy odmienia się jak „ein”. Przy **der** i **das** nie ma końcówki, przy **die** i w liczbie mnogiej dodajesz **-e**.",
+     "**sein** = jego, **ihr** = jej: Peter und **seine** Frau, Anna und **ihr** Mann.",
+     "Od teraz ucz się każdego rzeczownika razem z rodzajnikiem. Aplikacja zawsze o niego pyta."
+    ],
+    "table": [
+     [
+      "ich → mein",
+      "mein Vater",
+      "meine Mutter",
+      "meine Eltern"
+     ],
+     [
+      "du → dein",
+      "dein Vater",
+      "deine Mutter",
+      "deine Eltern"
+     ],
+     [
+      "er → sein",
+      "sein Vater",
+      "seine Mutter",
+      "seine Eltern"
+     ],
+     [
+      "sie → ihr",
+      "ihr Vater",
+      "ihre Mutter",
+      "ihre Eltern"
+     ],
+     [
+      "wir → unser",
+      "unser Vater",
+      "unsere Mutter",
+      "unsere Eltern"
+     ],
+     [
+      "Sie → Ihr",
+      "Ihr Vater",
+      "Ihre Mutter",
+      "Ihre Eltern"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "Das ist ___ Vater. (ich)",
+     "answers": [
+      "mein"
+     ],
+     "hint_pl": "zaimek dzierżawczy"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wie heißt ___ Mutter? (du)",
+     "answers": [
+      "deine"
+     ],
+     "hint_pl": "zaimek dzierżawczy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Peter und ___ Frau",
+     "options": [
+      "seine",
+      "ihre",
+      "sein"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Anna und ___ Mann",
+     "options": [
+      "ihr",
+      "sein",
+      "ihre"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ Eltern wohnen in Polen.",
+     "options": [
+      "Meine",
+      "Mein",
+      "Meiner"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Das ist ___ Sohn. (wir)",
+     "answers": [
+      "unser"
+     ],
+     "hint_pl": "zaimek dzierżawczy"
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ Kind ist klein.",
+     "options": [
+      "Das",
+      "Der",
+      "Die"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ Bruder ist groß.",
+     "options": [
+      "Der",
+      "Die",
+      "Das"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ist das ___ Tochter, Frau Klein? (Sie)",
+     "answers": [
+      "Ihre"
+     ],
+     "hint_pl": "forma grzecznościowa"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Hast du Geschwister?",
+     "translation_pl": "Czy masz rodzeństwo?"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Meine Schwester wohnt in Berlin.",
+     "translation_pl": "Moja siostra mieszka w Berlinie."
+    }
+   ]
+  },
+  {
+   "id": "a1-05",
+   "title_pl": "Dom i meble",
+   "words": [
+    {
+     "de": "das Haus",
+     "pl": "dom",
+     "form": "die Häuser",
+     "example_de": "Das Haus ist neu."
+    },
+    {
+     "de": "die Wohnung",
+     "pl": "mieszkanie",
+     "form": "die Wohnungen",
+     "example_de": "Die Wohnung hat drei Zimmer."
+    },
+    {
+     "de": "das Zimmer",
+     "pl": "pokój",
+     "form": "die Zimmer",
+     "example_de": "Mein Zimmer ist hell."
+    },
+    {
+     "de": "die Küche",
+     "pl": "kuchnia",
+     "form": "die Küchen",
+     "example_de": "Die Küche ist klein."
+    },
+    {
+     "de": "das Bad",
+     "pl": "łazienka",
+     "form": "die Bäder",
+     "example_de": "Wo ist das Bad?"
+    },
+    {
+     "de": "der Tisch",
+     "pl": "stół",
+     "form": "die Tische",
+     "example_de": "Der Tisch ist aus Holz."
+    },
+    {
+     "de": "der Stuhl",
+     "pl": "krzesło",
+     "form": "die Stühle",
+     "example_de": "Das ist ein Stuhl."
+    },
+    {
+     "de": "das Bett",
+     "pl": "łóżko",
+     "form": "die Betten",
+     "example_de": "Das Bett ist bequem."
+    },
+    {
+     "de": "der Schrank",
+     "pl": "szafa",
+     "form": "die Schränke",
+     "example_de": "Der Schrank ist zu groß."
+    },
+    {
+     "de": "die Lampe",
+     "pl": "lampa",
+     "form": "die Lampen",
+     "example_de": "Die Lampe ist modern."
+    },
+    {
+     "de": "das Fenster",
+     "pl": "okno",
+     "form": "die Fenster",
+     "example_de": "Das Fenster ist offen."
+    },
+    {
+     "de": "die Tür",
+     "pl": "drzwi",
+     "form": "die Türen",
+     "example_de": "Die Tür ist zu."
+    },
+    {
+     "de": "der Computer",
+     "pl": "komputer",
+     "form": "die Computer",
+     "example_de": "Der Computer ist alt."
+    },
+    {
+     "de": "neu",
+     "pl": "nowy",
+     "form": null,
+     "example_de": "Das Sofa ist neu."
+    },
+    {
+     "de": "schön",
+     "pl": "ładny",
+     "form": null,
+     "example_de": "Die Wohnung ist schön."
+    },
+    {
+     "de": "teuer",
+     "pl": "drogi",
+     "form": null,
+     "example_de": "Der Tisch ist sehr teuer."
+    },
+    {
+     "de": "billig",
+     "pl": "tani",
+     "form": null,
+     "example_de": "Die Lampe ist billig."
+    },
+    {
+     "de": "hell",
+     "pl": "jasny",
+     "form": null,
+     "example_de": "Das Zimmer ist hell."
+    },
+    {
+     "de": "die Miete",
+     "pl": "czynsz",
+     "form": "die Mieten",
+     "example_de": "Die Miete ist hoch."
+    },
+    {
+     "de": "hier",
+     "pl": "tutaj",
+     "form": null,
+     "example_de": "Hier ist die Küche."
+    }
+   ],
+   "grammar": {
+    "title_pl": "Der, die, das, ein, kein",
+    "paragraphs": [
+     "Rzeczownik ma jeden z trzech rodzajów, często inny niż po polsku: **der** Tisch, **die** Lampe, **das** Bett.",
+     "Pierwszy raz mówisz **ein/eine** (jakiś), potem **der/die/das** (ten konkretny): Das ist **ein** Stuhl. **Der** Stuhl ist neu.",
+     "Rzeczownik przeczysz przez **kein/keine**, a całe zdanie, czasownik i przymiotnik przez **nicht**. Liczba mnoga ma rodzajnik **die** i nie ma „ein”."
+    ],
+    "table": [
+     [
+      "der Tisch",
+      "ein Tisch",
+      "kein Tisch"
+     ],
+     [
+      "die Lampe",
+      "eine Lampe",
+      "keine Lampe"
+     ],
+     [
+      "das Bett",
+      "ein Bett",
+      "kein Bett"
+     ],
+     [
+      "die Stühle",
+      "Stühle",
+      "keine Stühle"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "___ Lampe ist modern.",
+     "options": [
+      "Die",
+      "Der",
+      "Das"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ Tisch ist teuer.",
+     "options": [
+      "Der",
+      "Die",
+      "Das"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ Fenster ist offen.",
+     "options": [
+      "Das",
+      "Der",
+      "Die"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Das ist ___ Stuhl.",
+     "answers": [
+      "ein"
+     ],
+     "hint_pl": "jakiś"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Das ist ___ Küche.",
+     "answers": [
+      "eine"
+     ],
+     "hint_pl": "jakaś"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Das ist ___ Bett, das ist ein Sofa.",
+     "answers": [
+      "kein"
+     ],
+     "hint_pl": "przeczenie"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Die Wohnung ist ___ teuer.",
+     "options": [
+      "nicht",
+      "kein",
+      "keine"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das sind ___ Stühle.",
+     "options": [
+      "keine",
+      "kein",
+      "nicht"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Hier ist ein Zimmer. ___ Zimmer ist hell.",
+     "options": [
+      "Das",
+      "Ein",
+      "Der"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Die Wohnung hat drei Zimmer.",
+     "translation_pl": "Mieszkanie ma trzy pokoje."
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Wo ist das Bad?",
+     "translation_pl": "Gdzie jest łazienka?"
+    }
+   ]
+  },
+  {
+   "id": "a1-06",
+   "title_pl": "Zakupy",
+   "words": [
+    {
+     "de": "kaufen",
+     "pl": "kupować",
+     "form": "er kauft",
+     "example_de": "Ich kaufe einen Computer."
+    },
+    {
+     "de": "brauchen",
+     "pl": "potrzebować",
+     "form": "er braucht",
+     "example_de": "Wir brauchen eine Lampe."
+    },
+    {
+     "de": "kosten",
+     "pl": "kosztować",
+     "form": "es kostet",
+     "example_de": "Was kostet das?"
+    },
+    {
+     "de": "bezahlen",
+     "pl": "płacić",
+     "form": "er bezahlt",
+     "example_de": "Kann ich mit Karte bezahlen?"
+    },
+    {
+     "de": "suchen",
+     "pl": "szukać",
+     "form": "er sucht",
+     "example_de": "Ich suche einen Stuhl."
+    },
+    {
+     "de": "nehmen",
+     "pl": "brać",
+     "form": "er nimmt",
+     "example_de": "Ich nehme den Apfel."
+    },
+    {
+     "de": "der Supermarkt",
+     "pl": "supermarket",
+     "form": "die Supermärkte",
+     "example_de": "Der Supermarkt ist offen."
+    },
+    {
+     "de": "das Geschäft",
+     "pl": "sklep, interes",
+     "form": "die Geschäfte",
+     "example_de": "Das Geschäft ist zu."
+    },
+    {
+     "de": "der Preis",
+     "pl": "cena",
+     "form": "die Preise",
+     "example_de": "Der Preis ist gut."
+    },
+    {
+     "de": "das Geld",
+     "pl": "pieniądze",
+     "form": null,
+     "example_de": "Ich habe kein Geld."
+    },
+    {
+     "de": "die Karte",
+     "pl": "karta",
+     "form": "die Karten",
+     "example_de": "Ich habe eine Karte."
+    },
+    {
+     "de": "die Tasche",
+     "pl": "torba, kieszeń",
+     "form": "die Taschen",
+     "example_de": "Die Tasche ist billig."
+    },
+    {
+     "de": "das Handy",
+     "pl": "telefon komórkowy",
+     "form": "die Handys",
+     "example_de": "Ich brauche ein Handy."
+    },
+    {
+     "de": "der Schlüssel",
+     "pl": "klucz",
+     "form": "die Schlüssel",
+     "example_de": "Ich suche den Schlüssel."
+    },
+    {
+     "de": "das Buch",
+     "pl": "książka",
+     "form": "die Bücher",
+     "example_de": "Sie kauft ein Buch."
+    },
+    {
+     "de": "die Uhr",
+     "pl": "zegar, zegarek",
+     "form": "die Uhren",
+     "example_de": "Die Uhr ist teuer."
+    },
+    {
+     "de": "der Kunde",
+     "pl": "klient",
+     "form": "die Kunden",
+     "example_de": "Der Kunde bezahlt bar."
+    },
+    {
+     "de": "viel",
+     "pl": "dużo",
+     "form": null,
+     "example_de": "Das kostet viel."
+    },
+    {
+     "de": "wenig",
+     "pl": "mało",
+     "form": null,
+     "example_de": "Ich habe wenig Geld."
+    },
+    {
+     "de": "wie viel",
+     "pl": "ile",
+     "form": null,
+     "example_de": "Wie viel kostet das?"
+    },
+    {
+     "de": "zusammen",
+     "pl": "razem",
+     "form": null,
+     "example_de": "Das macht zusammen zehn Euro."
+    }
+   ],
+   "grammar": {
+    "title_pl": "Biernik (Akkusativ): kogo? co?",
+    "paragraphs": [
+     "Po czasownikach haben, brauchen, kaufen, suchen, nehmen rzecz stoi w bierniku.",
+     "Zmienia się **tylko rodzaj męski**: der → **den**, ein → **einen**, kein → **keinen**, mein → **meinen**. Reszta zostaje bez zmian.",
+     "Ich suche **den** Schlüssel. Ich kaufe **eine** Tasche. Wir brauchen **ein** Bett."
+    ],
+    "table": [
+     [
+      "der Tisch",
+      "den Tisch",
+      "einen Tisch",
+      "keinen Tisch"
+     ],
+     [
+      "die Uhr",
+      "die Uhr",
+      "eine Uhr",
+      "keine Uhr"
+     ],
+     [
+      "das Buch",
+      "das Buch",
+      "ein Buch",
+      "kein Buch"
+     ],
+     [
+      "die Bücher",
+      "die Bücher",
+      "Bücher",
+      "keine Bücher"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "Ich suche ___ Schlüssel. (ten)",
+     "answers": [
+      "den"
+     ],
+     "hint_pl": "der → ?"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir brauchen ___ Tisch.",
+     "answers": [
+      "einen"
+     ],
+     "hint_pl": "jakiś"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Sie kauft ___ Uhr.",
+     "answers": [
+      "eine"
+     ],
+     "hint_pl": "jakiś"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Hast du ___ Computer?",
+     "options": [
+      "einen",
+      "ein",
+      "eine"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich habe ___ Geld.",
+     "options": [
+      "kein",
+      "keinen",
+      "keine"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich nehme ___ Buch.",
+     "options": [
+      "das",
+      "den",
+      "die"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er hat ___ Bruder.",
+     "options": [
+      "keinen",
+      "kein",
+      "keine"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich suche ___ Vater. (mein)",
+     "answers": [
+      "meinen"
+     ],
+     "hint_pl": "biernik"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Was ___ das? (kosten)",
+     "answers": [
+      "kostet"
+     ],
+     "hint_pl": "czasownik"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Wie viel kostet die Tasche?",
+     "translation_pl": "Ile kosztuje torba?"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Ich brauche einen Computer.",
+     "translation_pl": "Potrzebuję komputera."
+    }
+   ]
+  },
+  {
+   "id": "a1-07",
+   "title_pl": "Jedzenie i picie",
+   "words": [
+    {
+     "de": "essen",
+     "pl": "jeść",
+     "form": "er isst",
+     "example_de": "Wir essen heute Fisch."
+    },
+    {
+     "de": "trinken",
+     "pl": "pić",
+     "form": "er trinkt",
+     "example_de": "Ich trinke Kaffee."
+    },
+    {
+     "de": "mögen",
+     "pl": "lubić",
+     "form": "er mag",
+     "example_de": "Magst du Fisch?"
+    },
+    {
+     "de": "ich möchte",
+     "pl": "chciałbym, chciałabym",
+     "form": "er möchte",
+     "example_de": "Ich möchte einen Tee."
+    },
+    {
+     "de": "das Brot",
+     "pl": "chleb",
+     "form": "die Brote",
+     "example_de": "Das Brot ist frisch."
+    },
+    {
+     "de": "das Wasser",
+     "pl": "woda",
+     "form": null,
+     "example_de": "Ein Wasser, bitte."
+    },
+    {
+     "de": "der Kaffee",
+     "pl": "kawa",
+     "form": null,
+     "example_de": "Der Kaffee ist heiß."
+    },
+    {
+     "de": "der Tee",
+     "pl": "herbata",
+     "form": null,
+     "example_de": "Ich trinke keinen Tee."
+    },
+    {
+     "de": "die Milch",
+     "pl": "mleko",
+     "form": null,
+     "example_de": "Die Milch ist kalt."
+    },
+    {
+     "de": "das Bier",
+     "pl": "piwo",
+     "form": "die Biere",
+     "example_de": "Er trinkt ein Bier."
+    },
+    {
+     "de": "der Apfel",
+     "pl": "jabłko",
+     "form": "die Äpfel",
+     "example_de": "Der Apfel ist rot."
+    },
+    {
+     "de": "das Gemüse",
+     "pl": "warzywa",
+     "form": null,
+     "example_de": "Ich esse viel Gemüse."
+    },
+    {
+     "de": "das Obst",
+     "pl": "owoce",
+     "form": null,
+     "example_de": "Obst ist gesund."
+    },
+    {
+     "de": "das Fleisch",
+     "pl": "mięso",
+     "form": null,
+     "example_de": "Ich esse kein Fleisch."
+    },
+    {
+     "de": "der Fisch",
+     "pl": "ryba",
+     "form": "die Fische",
+     "example_de": "Der Fisch ist sehr gut."
+    },
+    {
+     "de": "das Ei",
+     "pl": "jajko",
+     "form": "die Eier",
+     "example_de": "Ich esse ein Ei."
+    },
+    {
+     "de": "der Käse",
+     "pl": "ser",
+     "form": null,
+     "example_de": "Der Käse kommt aus der Schweiz."
+    },
+    {
+     "de": "das Frühstück",
+     "pl": "śniadanie",
+     "form": null,
+     "example_de": "Das Frühstück ist fertig."
+    },
+    {
+     "de": "das Restaurant",
+     "pl": "restauracja",
+     "form": "die Restaurants",
+     "example_de": "Das Restaurant ist teuer."
+    },
+    {
+     "de": "die Rechnung",
+     "pl": "rachunek, faktura",
+     "form": "die Rechnungen",
+     "example_de": "Die Rechnung, bitte!"
+    },
+    {
+     "de": "lecker",
+     "pl": "smaczny",
+     "form": null,
+     "example_de": "Das Essen ist lecker."
+    },
+    {
+     "de": "der Hunger",
+     "pl": "głód",
+     "form": null,
+     "example_de": "Ich habe Hunger."
+    }
+   ],
+   "grammar": {
+    "title_pl": "Möchte, mag i zamawianie",
+    "paragraphs": [
+     "**Ich möchte** to grzeczne „chciałbym”. Drugi czasownik idzie na **koniec** zdania: Ich möchte einen Kaffee **trinken**.",
+     "**Mögen** znaczy lubić: Ich **mag** Fisch. Uwaga na osoby: ich mag, er mag, wir mögen.",
+     "**Essen** i **nehmen** zmieniają samogłoskę w 2. i 3. osobie: du **isst**, er **isst**; du **nimmst**, er **nimmt**."
+    ],
+    "table": [
+     [
+      "ich möchte",
+      "ich mag",
+      "ich esse"
+     ],
+     [
+      "du möchtest",
+      "du magst",
+      "du isst"
+     ],
+     [
+      "er/sie möchte",
+      "er/sie mag",
+      "er/sie isst"
+     ],
+     [
+      "wir möchten",
+      "wir mögen",
+      "wir essen"
+     ],
+     [
+      "ihr möchtet",
+      "ihr mögt",
+      "ihr esst"
+     ],
+     [
+      "Sie möchten",
+      "Sie mögen",
+      "Sie essen"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "Ich ___ einen Kaffee, bitte.",
+     "answers": [
+      "möchte"
+     ],
+     "hint_pl": "chciałbym"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Er ___ keinen Fisch. (mögen)",
+     "answers": [
+      "mag"
+     ],
+     "hint_pl": "mögen"
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ du Fleisch? (essen)",
+     "answers": [
+      "Isst"
+     ],
+     "hint_pl": "essen"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Was ___ Sie trinken?",
+     "options": [
+      "möchten",
+      "möchtet",
+      "möchte"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich trinke ___ Tee.",
+     "options": [
+      "keinen",
+      "kein",
+      "keine"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich habe ___.",
+     "options": [
+      "Hunger",
+      "hungrig",
+      "hungern"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Sie ___ den Fisch. (nehmen, ona)",
+     "answers": [
+      "nimmt"
+     ],
+     "hint_pl": "nehmen"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir ___ Gemüse.",
+     "options": [
+      "mögen",
+      "mag",
+      "mögt"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich möchte ein Bier ___.",
+     "options": [
+      "trinken",
+      "trinke",
+      "trinkt"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Ich möchte einen Tee trinken.",
+     "translation_pl": "Chciałbym wypić herbatę."
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Die Rechnung bitte.",
+     "translation_pl": "Poproszę rachunek."
+    }
+   ]
+  },
+  {
+   "id": "a1-08",
+   "title_pl": "Czas, dni i terminy",
+   "words": [
+    {
+     "de": "die Zeit",
+     "pl": "czas",
+     "form": "die Zeiten",
+     "example_de": "Ich habe keine Zeit."
+    },
+    {
+     "de": "die Stunde",
+     "pl": "godzina (60 minut)",
+     "form": "die Stunden",
+     "example_de": "Der Kurs dauert eine Stunde."
+    },
+    {
+     "de": "die Minute",
+     "pl": "minuta",
+     "form": "die Minuten",
+     "example_de": "Es dauert zehn Minuten."
+    },
+    {
+     "de": "der Tag",
+     "pl": "dzień",
+     "form": "die Tage",
+     "example_de": "Der Tag ist lang."
+    },
+    {
+     "de": "die Woche",
+     "pl": "tydzień",
+     "form": "die Wochen",
+     "example_de": "Die Woche hat sieben Tage."
+    },
+    {
+     "de": "der Monat",
+     "pl": "miesiąc",
+     "form": "die Monate",
+     "example_de": "Ein Monat hat vier Wochen."
+    },
+    {
+     "de": "der Montag",
+     "pl": "poniedziałek",
+     "form": "die Montage",
+     "example_de": "Am Montag arbeite ich."
+    },
+    {
+     "de": "der Mittwoch",
+     "pl": "środa",
+     "form": "die Mittwoche",
+     "example_de": "Am Mittwoch lerne ich Deutsch."
+    },
+    {
+     "de": "der Freitag",
+     "pl": "piątek",
+     "form": "die Freitage",
+     "example_de": "Am Freitag habe ich Zeit."
+    },
+    {
+     "de": "der Samstag",
+     "pl": "sobota",
+     "form": "die Samstage",
+     "example_de": "Am Samstag kaufe ich ein."
+    },
+    {
+     "de": "das Wochenende",
+     "pl": "weekend",
+     "form": "die Wochenenden",
+     "example_de": "Am Wochenende schlafe ich lange."
+    },
+    {
+     "de": "der Termin",
+     "pl": "termin, spotkanie",
+     "form": "die Termine",
+     "example_de": "Ich habe um neun einen Termin."
+    },
+    {
+     "de": "heute",
+     "pl": "dzisiaj",
+     "form": null,
+     "example_de": "Heute ist Montag."
+    },
+    {
+     "de": "morgen",
+     "pl": "jutro",
+     "form": null,
+     "example_de": "Morgen habe ich Zeit."
+    },
+    {
+     "de": "gestern",
+     "pl": "wczoraj",
+     "form": null,
+     "example_de": "Gestern war Sonntag."
+    },
+    {
+     "de": "jetzt",
+     "pl": "teraz",
+     "form": null,
+     "example_de": "Jetzt lerne ich Deutsch."
+    },
+    {
+     "de": "immer",
+     "pl": "zawsze",
+     "form": null,
+     "example_de": "Er kommt immer zu spät."
+    },
+    {
+     "de": "oft",
+     "pl": "często",
+     "form": null,
+     "example_de": "Ich trinke oft Kaffee."
+    },
+    {
+     "de": "nie",
+     "pl": "nigdy",
+     "form": null,
+     "example_de": "Sie isst nie Fleisch."
+    },
+    {
+     "de": "halb",
+     "pl": "w pół do",
+     "form": null,
+     "example_de": "Es ist halb acht."
+    },
+    {
+     "de": "wann",
+     "pl": "kiedy",
+     "form": null,
+     "example_de": "Wann kommst du?"
+    },
+    {
+     "de": "spät",
+     "pl": "późno",
+     "form": null,
+     "example_de": "Wie spät ist es?"
+    }
+   ],
+   "grammar": {
+    "title_pl": "Czasownik zawsze drugi; um, am, im",
+    "paragraphs": [
+     "Na pierwszym miejscu może stać czas albo miejsce, ale czasownik zostaje **drugi**, a podmiot przeskakuje za niego: Heute **arbeite** ich. Am Montag **lerne** ich Deutsch.",
+     "**um** + godzina, **am** + dzień i pora dnia, **im** + miesiąc i pora roku.",
+     "Uwaga: **halb acht** to 7:30 (w pół do ósmej), dokładnie jak po polsku."
+    ],
+    "table": [
+     [
+      "um neun Uhr",
+      "o dziewiątej"
+     ],
+     [
+      "am Montag, am Morgen",
+      "w poniedziałek, rano"
+     ],
+     [
+      "im Mai, im Sommer",
+      "w maju, latem"
+     ],
+     [
+      "von neun bis fünf",
+      "od dziewiątej do piątej"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Der Termin ist ___ neun Uhr.",
+     "options": [
+      "um",
+      "am",
+      "im"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ Freitag habe ich Zeit.",
+     "options": [
+      "Am",
+      "Um",
+      "Im"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Mein Urlaub ist ___ Juli.",
+     "options": [
+      "im",
+      "am",
+      "um"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Halb acht to",
+     "options": [
+      "7:30",
+      "8:30",
+      "7:50"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Heute ___ nicht.",
+     "options": [
+      "arbeite ich",
+      "ich arbeite",
+      "arbeiten ich"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ spät ist es?",
+     "answers": [
+      "Wie"
+     ],
+     "hint_pl": "pytanie o godzinę"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich arbeite ___ neun bis fünf.",
+     "answers": [
+      "von"
+     ],
+     "hint_pl": "od"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Morgen ___ ich keine Zeit. (haben)",
+     "answers": [
+      "habe"
+     ],
+     "hint_pl": "haben"
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ kommst du? – Um acht.",
+     "answers": [
+      "Wann"
+     ],
+     "hint_pl": "kiedy"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Am Montag lerne ich Deutsch.",
+     "translation_pl": "W poniedziałek uczę się niemieckiego."
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Heute habe ich keine Zeit.",
+     "translation_pl": "Dzisiaj nie mam czasu."
+    }
+   ]
+  },
+  {
+   "id": "a1-09",
+   "title_pl": "Mój dzień",
+   "words": [
+    {
+     "de": "aufstehen",
+     "pl": "wstawać",
+     "form": "er steht auf",
+     "example_de": "Ich stehe um sechs auf."
+    },
+    {
+     "de": "anfangen",
+     "pl": "zaczynać (się)",
+     "form": "er fängt an",
+     "example_de": "Die Arbeit fängt um neun an."
+    },
+    {
+     "de": "einkaufen",
+     "pl": "robić zakupy",
+     "form": "er kauft ein",
+     "example_de": "Am Samstag kaufe ich ein."
+    },
+    {
+     "de": "anrufen",
+     "pl": "dzwonić do kogoś",
+     "form": "er ruft an",
+     "example_de": "Ich rufe dich morgen an."
+    },
+    {
+     "de": "fernsehen",
+     "pl": "oglądać telewizję",
+     "form": "er sieht fern",
+     "example_de": "Abends sehe ich fern."
+    },
+    {
+     "de": "aufräumen",
+     "pl": "sprzątać",
+     "form": "er räumt auf",
+     "example_de": "Sie räumt das Zimmer auf."
+    },
+    {
+     "de": "arbeiten",
+     "pl": "pracować",
+     "form": "er arbeitet",
+     "example_de": "Ich arbeite im Büro."
+    },
+    {
+     "de": "schlafen",
+     "pl": "spać",
+     "form": "er schläft",
+     "example_de": "Er schläft acht Stunden."
+    },
+    {
+     "de": "kochen",
+     "pl": "gotować",
+     "form": "er kocht",
+     "example_de": "Mein Vater kocht gut."
+    },
+    {
+     "de": "frühstücken",
+     "pl": "jeść śniadanie",
+     "form": "er frühstückt",
+     "example_de": "Wir frühstücken um sieben."
+    },
+    {
+     "de": "duschen",
+     "pl": "brać prysznic",
+     "form": "er duscht",
+     "example_de": "Ich dusche am Morgen."
+    },
+    {
+     "de": "gehen",
+     "pl": "iść",
+     "form": "er geht",
+     "example_de": "Ich gehe nach Hause."
+    },
+    {
+     "de": "machen",
+     "pl": "robić",
+     "form": "er macht",
+     "example_de": "Was machst du heute?"
+    },
+    {
+     "de": "die Arbeit",
+     "pl": "praca",
+     "form": "die Arbeiten",
+     "example_de": "Die Arbeit ist interessant."
+    },
+    {
+     "de": "der Morgen",
+     "pl": "poranek",
+     "form": "die Morgen",
+     "example_de": "Am Morgen trinke ich Kaffee."
+    },
+    {
+     "de": "der Abend",
+     "pl": "wieczór",
+     "form": "die Abende",
+     "example_de": "Am Abend koche ich."
+    },
+    {
+     "de": "nach Hause",
+     "pl": "do domu",
+     "form": null,
+     "example_de": "Ich gehe jetzt nach Hause."
+    },
+    {
+     "de": "zu Hause",
+     "pl": "w domu",
+     "form": null,
+     "example_de": "Ich bin zu Hause."
+    },
+    {
+     "de": "dann",
+     "pl": "potem",
+     "form": null,
+     "example_de": "Dann gehe ich zur Arbeit."
+    },
+    {
+     "de": "früh",
+     "pl": "wcześnie",
+     "form": null,
+     "example_de": "Ich stehe früh auf."
+    },
+    {
+     "de": "müde",
+     "pl": "zmęczony",
+     "form": null,
+     "example_de": "Am Abend bin ich müde."
+    }
+   ],
+   "grammar": {
+    "title_pl": "Czasowniki rozdzielnie złożone",
+    "paragraphs": [
+     "Czasowniki z przedrostkiem **auf-, an-, ein-, fern-, aus-, mit-, ab-** rozpadają się: przedrostek idzie na **koniec** zdania.",
+     "Ich **stehe** um sechs **auf**. Wann **fängt** der Kurs **an**?",
+     "Z „möchte” i czasownikami modalnymi zostają w całości na końcu: Ich möchte früh **aufstehen**."
+    ],
+    "table": [
+     [
+      "aufstehen",
+      "ich stehe auf",
+      "er steht auf"
+     ],
+     [
+      "anrufen",
+      "ich rufe an",
+      "er ruft an"
+     ],
+     [
+      "einkaufen",
+      "ich kaufe ein",
+      "er kauft ein"
+     ],
+     [
+      "fernsehen",
+      "ich sehe fern",
+      "er sieht fern"
+     ],
+     [
+      "anfangen",
+      "ich fange an",
+      "er fängt an"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "Ich stehe um sechs Uhr ___.",
+     "answers": [
+      "auf"
+     ],
+     "hint_pl": "aufstehen"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wann fängt der Film ___?",
+     "answers": [
+      "an"
+     ],
+     "hint_pl": "anfangen"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich ___ dich morgen an. (anrufen)",
+     "answers": [
+      "rufe"
+     ],
+     "hint_pl": "anrufen"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Am Samstag kaufen wir ___.",
+     "options": [
+      "ein",
+      "auf",
+      "an"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er ___ am Abend fern.",
+     "options": [
+      "sieht",
+      "seht",
+      "sehe"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich möchte früh ___.",
+     "options": [
+      "aufstehen",
+      "stehe auf",
+      "auf stehen"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich gehe jetzt ___ Hause.",
+     "options": [
+      "nach",
+      "zu",
+      "in"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich bin ___ Hause.",
+     "options": [
+      "zu",
+      "nach",
+      "in"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Er ___ acht Stunden. (schlafen)",
+     "answers": [
+      "schläft"
+     ],
+     "hint_pl": "schlafen"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Ich stehe um sechs Uhr auf.",
+     "translation_pl": "Wstaję o szóstej."
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Am Abend sehe ich fern.",
+     "translation_pl": "Wieczorem oglądam telewizję."
+    }
+   ]
+  },
+  {
+   "id": "a1-10",
+   "title_pl": "Czas wolny",
+   "words": [
+    {
+     "de": "lesen",
+     "pl": "czytać",
+     "form": "er liest",
+     "example_de": "Sie liest ein Buch."
+    },
+    {
+     "de": "fahren",
+     "pl": "jechać",
+     "form": "er fährt",
+     "example_de": "Er fährt nach Berlin."
+    },
+    {
+     "de": "sehen",
+     "pl": "widzieć",
+     "form": "er sieht",
+     "example_de": "Siehst du das Haus?"
+    },
+    {
+     "de": "treffen",
+     "pl": "spotykać",
+     "form": "er trifft",
+     "example_de": "Am Freitag treffe ich Freunde."
+    },
+    {
+     "de": "spielen",
+     "pl": "grać, bawić się",
+     "form": "er spielt",
+     "example_de": "Wir spielen Fußball."
+    },
+    {
+     "de": "schwimmen",
+     "pl": "pływać",
+     "form": "er schwimmt",
+     "example_de": "Ich schwimme gern."
+    },
+    {
+     "de": "laufen",
+     "pl": "biegać, iść",
+     "form": "er läuft",
+     "example_de": "Sie läuft jeden Tag."
+    },
+    {
+     "de": "hören",
+     "pl": "słuchać, słyszeć",
+     "form": "er hört",
+     "example_de": "Ich höre gern Musik."
+    },
+    {
+     "de": "reisen",
+     "pl": "podróżować",
+     "form": "er reist",
+     "example_de": "Wir reisen viel."
+    },
+    {
+     "de": "tanzen",
+     "pl": "tańczyć",
+     "form": "er tanzt",
+     "example_de": "Tanzt du gern?"
+    },
+    {
+     "de": "die Musik",
+     "pl": "muzyka",
+     "form": null,
+     "example_de": "Die Musik ist laut."
+    },
+    {
+     "de": "der Film",
+     "pl": "film",
+     "form": "die Filme",
+     "example_de": "Der Film ist langweilig."
+    },
+    {
+     "de": "das Kino",
+     "pl": "kino",
+     "form": "die Kinos",
+     "example_de": "Wir gehen ins Kino."
+    },
+    {
+     "de": "der Sport",
+     "pl": "sport",
+     "form": null,
+     "example_de": "Ich mache viel Sport."
+    },
+    {
+     "de": "das Fahrrad",
+     "pl": "rower",
+     "form": "die Fahrräder",
+     "example_de": "Ich fahre gern Fahrrad."
+    },
+    {
+     "de": "die Freizeit",
+     "pl": "czas wolny",
+     "form": null,
+     "example_de": "Was machst du in der Freizeit?"
+    },
+    {
+     "de": "der Urlaub",
+     "pl": "urlop",
+     "form": "die Urlaube",
+     "example_de": "Im Urlaub schlafe ich lange."
+    },
+    {
+     "de": "gern",
+     "pl": "chętnie",
+     "form": null,
+     "example_de": "Ich lese gern."
+    },
+    {
+     "de": "lieber",
+     "pl": "chętniej, raczej",
+     "form": null,
+     "example_de": "Ich trinke lieber Tee."
+    },
+    {
+     "de": "langweilig",
+     "pl": "nudny",
+     "form": null,
+     "example_de": "Das Buch ist langweilig."
+    },
+    {
+     "de": "interessant",
+     "pl": "ciekawy",
+     "form": null,
+     "example_de": "Der Film ist interessant."
+    }
+   ],
+   "grammar": {
+    "title_pl": "Zmiana samogłoski i „gern”",
+    "paragraphs": [
+     "Część czasowników zmienia samogłoskę, ale tylko przy **du** i **er/sie/es**: a → ä, e → i lub ie, au → äu.",
+     "To, że coś lubisz robić, mówisz przez czasownik + **gern**: Ich lese **gern**. Dosłownie „chętnie czytam”.",
+     "Porównanie dwóch rzeczy: **lieber** (wolę): Ich spiele **lieber** Fußball."
+    ],
+    "table": [
+     [
+      "fahren",
+      "du fährst",
+      "er fährt"
+     ],
+     [
+      "laufen",
+      "du läufst",
+      "er läuft"
+     ],
+     [
+      "lesen",
+      "du liest",
+      "er liest"
+     ],
+     [
+      "sehen",
+      "du siehst",
+      "er sieht"
+     ],
+     [
+      "treffen",
+      "du triffst",
+      "er trifft"
+     ],
+     [
+      "sprechen",
+      "du sprichst",
+      "er spricht"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "Er ___ nach Berlin. (fahren)",
+     "answers": [
+      "fährt"
+     ],
+     "hint_pl": "fahren"
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ du gern? (lesen)",
+     "answers": [
+      "Liest"
+     ],
+     "hint_pl": "lesen"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Sie ___ Freunde. (treffen, ona)",
+     "answers": [
+      "trifft"
+     ],
+     "hint_pl": "treffen"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ihr ___ Fahrrad.",
+     "options": [
+      "fahrt",
+      "fährt",
+      "fahren"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich höre ___ Musik.",
+     "options": [
+      "gern",
+      "gut",
+      "viele"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Du ___ schnell.",
+     "options": [
+      "läufst",
+      "laufst",
+      "lauft"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Kaffee ist gut, aber Tee trinke ich ___. (wolę)",
+     "options": [
+      "lieber",
+      "gern",
+      "gut"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ du das Haus? (sehen)",
+     "answers": [
+      "Siehst"
+     ],
+     "hint_pl": "sehen"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir gehen heute ___ Kino.",
+     "options": [
+      "ins",
+      "im",
+      "nach"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Ich fahre gern Fahrrad.",
+     "translation_pl": "Lubię jeździć na rowerze."
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Was machst du am Wochenende?",
+     "translation_pl": "Co robisz w weekend?"
+    }
+   ]
+  },
+  {
+   "id": "a1-11",
+   "title_pl": "W mieście",
+   "words": [
+    {
+     "de": "der Bahnhof",
+     "pl": "dworzec",
+     "form": "die Bahnhöfe",
+     "example_de": "Der Bahnhof ist groß."
+    },
+    {
+     "de": "die Haltestelle",
+     "pl": "przystanek",
+     "form": "die Haltestellen",
+     "example_de": "Wo ist die Haltestelle?"
+    },
+    {
+     "de": "der Platz",
+     "pl": "plac, miejsce",
+     "form": "die Plätze",
+     "example_de": "Der Platz ist frei."
+    },
+    {
+     "de": "die Kirche",
+     "pl": "kościół",
+     "form": "die Kirchen",
+     "example_de": "Die Kirche ist sehr alt."
+    },
+    {
+     "de": "die Bank",
+     "pl": "bank, ławka",
+     "form": "die Banken / die Bänke",
+     "example_de": "Die Bank ist neben dem Hotel."
+    },
+    {
+     "de": "die Post",
+     "pl": "poczta",
+     "form": null,
+     "example_de": "Die Post ist geschlossen."
+    },
+    {
+     "de": "die Apotheke",
+     "pl": "apteka",
+     "form": "die Apotheken",
+     "example_de": "Gibt es hier eine Apotheke?"
+    },
+    {
+     "de": "das Krankenhaus",
+     "pl": "szpital",
+     "form": "die Krankenhäuser",
+     "example_de": "Das Krankenhaus ist weit."
+    },
+    {
+     "de": "der Park",
+     "pl": "park",
+     "form": "die Parks",
+     "example_de": "Wir gehen in den Park."
+    },
+    {
+     "de": "links",
+     "pl": "po lewej, w lewo",
+     "form": null,
+     "example_de": "Gehen Sie links."
+    },
+    {
+     "de": "rechts",
+     "pl": "po prawej, w prawo",
+     "form": null,
+     "example_de": "Das Hotel ist rechts."
+    },
+    {
+     "de": "geradeaus",
+     "pl": "prosto",
+     "form": null,
+     "example_de": "Gehen Sie geradeaus."
+    },
+    {
+     "de": "neben",
+     "pl": "obok",
+     "form": null,
+     "example_de": "Die Bank ist neben der Post."
+    },
+    {
+     "de": "vor",
+     "pl": "przed",
+     "form": null,
+     "example_de": "Das Auto steht vor dem Haus."
+    },
+    {
+     "de": "hinter",
+     "pl": "za (z tyłu)",
+     "form": null,
+     "example_de": "Der Park ist hinter der Schule."
+    },
+    {
+     "de": "zwischen",
+     "pl": "między",
+     "form": null,
+     "example_de": "Das Café ist zwischen der Bank und der Post."
+    },
+    {
+     "de": "weit",
+     "pl": "daleko",
+     "form": null,
+     "example_de": "Ist es weit?"
+    },
+    {
+     "de": "in der Nähe",
+     "pl": "w pobliżu",
+     "form": null,
+     "example_de": "Ist hier eine Bank in der Nähe?"
+    },
+    {
+     "de": "es gibt",
+     "pl": "jest, istnieje",
+     "form": null,
+     "example_de": "Hier gibt es einen Park."
+    },
+    {
+     "de": "geschlossen",
+     "pl": "zamknięty",
+     "form": null,
+     "example_de": "Am Sonntag ist alles geschlossen."
+    },
+    {
+     "de": "der Weg",
+     "pl": "droga",
+     "form": "die Wege",
+     "example_de": "Der Weg ist lang."
+    }
+   ],
+   "grammar": {
+    "title_pl": "Celownik (Dativ) po „gdzie?”",
+    "paragraphs": [
+     "Na pytanie **wo?** (gdzie coś jest) po in, an, auf, neben, vor, hinter, zwischen, unter, über stoi celownik.",
+     "der i das → **dem**, die → **der**, liczba mnoga die → **den** (+n przy rzeczowniku).",
+     "Skróty: in dem = **im**, an dem = **am**. Po **es gibt** jest biernik: Es gibt **einen** Park."
+    ],
+    "table": [
+     [
+      "der Park",
+      "im Park",
+      "ein Park → in einem Park"
+     ],
+     [
+      "die Post",
+      "neben der Post",
+      "eine Bank → in einer Bank"
+     ],
+     [
+      "das Hotel",
+      "vor dem Hotel",
+      "ein Hotel → in einem Hotel"
+     ],
+     [
+      "die Häuser",
+      "zwischen den Häusern",
+      "—"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "Das Auto steht vor ___ Haus.",
+     "answers": [
+      "dem"
+     ],
+     "hint_pl": "das Haus"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Die Bank ist neben ___ Post.",
+     "answers": [
+      "der"
+     ],
+     "hint_pl": "die Post"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Es gibt hier ___ Park.",
+     "answers": [
+      "einen"
+     ],
+     "hint_pl": "biernik!"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir sind ___ Park.",
+     "options": [
+      "im",
+      "in den",
+      "ins"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das Café ist hinter ___ Kirche.",
+     "options": [
+      "der",
+      "die",
+      "dem"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das Hotel ist zwischen ___ Bahnhof und der Bank.",
+     "options": [
+      "dem",
+      "der",
+      "den"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er arbeitet in ___ Bank.",
+     "options": [
+      "einer",
+      "eine",
+      "einem"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Gehen Sie ___, dann links.",
+     "options": [
+      "geradeaus",
+      "gerade",
+      "rechtsaus"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ist hier eine Apotheke in der ___?",
+     "answers": [
+      "Nähe"
+     ],
+     "hint_pl": "w pobliżu"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Wo ist der Bahnhof?",
+     "translation_pl": "Gdzie jest dworzec?"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Gibt es hier eine Bank?",
+     "translation_pl": "Czy jest tu bank?"
+    }
+   ]
+  },
+  {
+   "id": "a1-12",
+   "title_pl": "Praca i biuro",
+   "words": [
+    {
+     "de": "der Beruf",
+     "pl": "zawód",
+     "form": "die Berufe",
+     "example_de": "Was sind Sie von Beruf?"
+    },
+    {
+     "de": "die Firma",
+     "pl": "firma",
+     "form": "die Firmen",
+     "example_de": "Die Firma ist international."
+    },
+    {
+     "de": "das Büro",
+     "pl": "biuro",
+     "form": "die Büros",
+     "example_de": "Ich bin heute im Büro."
+    },
+    {
+     "de": "der Kollege",
+     "pl": "kolega z pracy",
+     "form": "die Kollegen",
+     "example_de": "Mein Kollege hilft mir."
+    },
+    {
+     "de": "die Kollegin",
+     "pl": "koleżanka z pracy",
+     "form": "die Kolleginnen",
+     "example_de": "Die Kollegin ist nett."
+    },
+    {
+     "de": "der Chef",
+     "pl": "szef",
+     "form": "die Chefs",
+     "example_de": "Der Chef kommt um zehn."
+    },
+    {
+     "de": "die Besprechung",
+     "pl": "zebranie, narada",
+     "form": "die Besprechungen",
+     "example_de": "Die Besprechung dauert eine Stunde."
+    },
+    {
+     "de": "der Bericht",
+     "pl": "raport",
+     "form": "die Berichte",
+     "example_de": "Ich muss einen Bericht schreiben."
+    },
+    {
+     "de": "die E-Mail",
+     "pl": "e-mail",
+     "form": "die E-Mails",
+     "example_de": "Ich schreibe eine E-Mail."
+    },
+    {
+     "de": "das Ergebnis",
+     "pl": "wynik",
+     "form": "die Ergebnisse",
+     "example_de": "Das Ergebnis ist gut."
+    },
+    {
+     "de": "die Kosten",
+     "pl": "koszty",
+     "form": "tylko liczba mnoga",
+     "example_de": "Die Kosten sind hoch."
+    },
+    {
+     "de": "schreiben",
+     "pl": "pisać",
+     "form": "er schreibt",
+     "example_de": "Sie schreibt eine E-Mail."
+    },
+    {
+     "de": "helfen",
+     "pl": "pomagać",
+     "form": "er hilft",
+     "example_de": "Kannst du mir helfen?"
+    },
+    {
+     "de": "prüfen",
+     "pl": "sprawdzać",
+     "form": "er prüft",
+     "example_de": "Ich prüfe die Rechnung."
+    },
+    {
+     "de": "können",
+     "pl": "móc, umieć",
+     "form": "er kann",
+     "example_de": "Ich kann gut rechnen."
+    },
+    {
+     "de": "müssen",
+     "pl": "musieć",
+     "form": "er muss",
+     "example_de": "Ich muss heute lange arbeiten."
+    },
+    {
+     "de": "wollen",
+     "pl": "chcieć",
+     "form": "er will",
+     "example_de": "Wir wollen die Kosten prüfen."
+    },
+    {
+     "de": "dürfen",
+     "pl": "mieć pozwolenie, móc",
+     "form": "er darf",
+     "example_de": "Darf ich hier telefonieren?"
+    },
+    {
+     "de": "wichtig",
+     "pl": "ważny",
+     "form": null,
+     "example_de": "Der Termin ist wichtig."
+    },
+    {
+     "de": "fertig",
+     "pl": "gotowy",
+     "form": null,
+     "example_de": "Der Bericht ist fertig."
+    },
+    {
+     "de": "der Fehler",
+     "pl": "błąd",
+     "form": "die Fehler",
+     "example_de": "Hier ist ein Fehler."
+    }
+   ],
+   "grammar": {
+    "title_pl": "Czasowniki modalne",
+    "paragraphs": [
+     "**können, müssen, wollen, dürfen** stoją na drugim miejscu, a właściwy czasownik idzie w bezokoliczniku na **koniec**: Ich **muss** den Bericht **schreiben**.",
+     "Formy **ich** i **er/sie** są identyczne i bez końcówki: ich kann, er kann.",
+     "**nicht dürfen** = nie wolno, **nicht müssen** = nie trzeba. To częsta pułapka."
+    ],
+    "table": [
+     [
+      "ich",
+      "kann",
+      "muss",
+      "will",
+      "darf"
+     ],
+     [
+      "du",
+      "kannst",
+      "musst",
+      "willst",
+      "darfst"
+     ],
+     [
+      "er/sie",
+      "kann",
+      "muss",
+      "will",
+      "darf"
+     ],
+     [
+      "wir",
+      "können",
+      "müssen",
+      "wollen",
+      "dürfen"
+     ],
+     [
+      "ihr",
+      "könnt",
+      "müsst",
+      "wollt",
+      "dürft"
+     ],
+     [
+      "Sie",
+      "können",
+      "müssen",
+      "wollen",
+      "dürfen"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "Ich ___ heute lange arbeiten. (müssen)",
+     "answers": [
+      "muss"
+     ],
+     "hint_pl": "müssen"
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ du mir helfen? (können)",
+     "answers": [
+      "Kannst"
+     ],
+     "hint_pl": "können"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Er ___ nach Hause gehen. (wollen)",
+     "answers": [
+      "will"
+     ],
+     "hint_pl": "wollen"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Hier ___ Sie nicht rauchen. (nie wolno)",
+     "options": [
+      "dürfen",
+      "müssen",
+      "wollen"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich muss den Bericht ___.",
+     "options": [
+      "schreiben",
+      "schreibe",
+      "schreibt"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er ___ gut Deutsch sprechen.",
+     "options": [
+      "kann",
+      "kannt",
+      "können"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Du ___ morgen nicht kommen. (nie trzeba)",
+     "options": [
+      "musst",
+      "darfst",
+      "willst"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich bin heute ___ Büro.",
+     "options": [
+      "im",
+      "in",
+      "ins"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir ___ die Rechnung prüfen. (müssen)",
+     "answers": [
+      "müssen"
+     ],
+     "hint_pl": "müssen"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Ich muss einen Bericht schreiben.",
+     "translation_pl": "Muszę napisać raport."
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Können Sie mir helfen?",
+     "translation_pl": "Czy może mi pan/pani pomóc?"
+    }
+   ]
+  },
+  {
+   "id": "a1-13",
+   "title_pl": "Zdrowie i ciało",
+   "words": [
+    {
+     "de": "der Kopf",
+     "pl": "głowa",
+     "form": "die Köpfe",
+     "example_de": "Mein Kopf tut weh."
+    },
+    {
+     "de": "der Bauch",
+     "pl": "brzuch",
+     "form": "die Bäuche",
+     "example_de": "Mein Bauch tut weh."
+    },
+    {
+     "de": "der Rücken",
+     "pl": "plecy",
+     "form": "die Rücken",
+     "example_de": "Der Rücken tut weh."
+    },
+    {
+     "de": "die Hand",
+     "pl": "dłoń, ręka",
+     "form": "die Hände",
+     "example_de": "Die Hand ist kalt."
+    },
+    {
+     "de": "der Fuß",
+     "pl": "stopa",
+     "form": "die Füße",
+     "example_de": "Mein Fuß tut weh."
+    },
+    {
+     "de": "das Bein",
+     "pl": "noga",
+     "form": "die Beine",
+     "example_de": "Das Bein ist lang."
+    },
+    {
+     "de": "das Auge",
+     "pl": "oko",
+     "form": "die Augen",
+     "example_de": "Sie hat blaue Augen."
+    },
+    {
+     "de": "der Zahn",
+     "pl": "ząb",
+     "form": "die Zähne",
+     "example_de": "Der Zahn tut weh."
+    },
+    {
+     "de": "der Arzt",
+     "pl": "lekarz",
+     "form": "die Ärzte",
+     "example_de": "Ich gehe zum Arzt."
+    },
+    {
+     "de": "die Ärztin",
+     "pl": "lekarka",
+     "form": "die Ärztinnen",
+     "example_de": "Die Ärztin ist sehr gut."
+    },
+    {
+     "de": "krank",
+     "pl": "chory",
+     "form": null,
+     "example_de": "Er ist heute krank."
+    },
+    {
+     "de": "gesund",
+     "pl": "zdrowy",
+     "form": null,
+     "example_de": "Obst ist gesund."
+    },
+    {
+     "de": "das Fieber",
+     "pl": "gorączka",
+     "form": null,
+     "example_de": "Das Kind hat Fieber."
+    },
+    {
+     "de": "die Schmerzen",
+     "pl": "ból (bóle)",
+     "form": "liczba mnoga",
+     "example_de": "Ich habe Schmerzen."
+    },
+    {
+     "de": "das Medikament",
+     "pl": "lek",
+     "form": "die Medikamente",
+     "example_de": "Nehmen Sie das Medikament."
+    },
+    {
+     "de": "wehtun",
+     "pl": "boleć",
+     "form": "es tut weh",
+     "example_de": "Mein Zahn tut weh."
+    },
+    {
+     "de": "bleiben",
+     "pl": "zostawać",
+     "form": "er bleibt",
+     "example_de": "Bleiben Sie im Bett!"
+    },
+    {
+     "de": "sollen",
+     "pl": "mieć (powinność)",
+     "form": "er soll",
+     "example_de": "Ich soll viel trinken."
+    },
+    {
+     "de": "warten",
+     "pl": "czekać",
+     "form": "er wartet",
+     "example_de": "Warten Sie bitte hier."
+    },
+    {
+     "de": "der Husten",
+     "pl": "kaszel",
+     "form": null,
+     "example_de": "Ich habe Husten."
+    },
+    {
+     "de": "schlecht",
+     "pl": "źle, zły",
+     "form": null,
+     "example_de": "Mir ist schlecht."
+    }
+   ],
+   "grammar": {
+    "title_pl": "Tryb rozkazujący i „sollen”",
+    "paragraphs": [
+     "Do **Sie**: czasownik + Sie: **Bleiben Sie** im Bett!",
+     "Do **du**: odcinasz „du” i końcówkę -st: du kommst → **Komm!** Zmiana e → i zostaje: **Nimm!**, **Iss!** Zmiana a → ä znika: **Fahr!**",
+     "Do **ihr**: forma ihr bez zaimka: **Kommt!** Gdy przekazujesz zalecenie innej osoby, używasz **sollen**: Der Arzt sagt, ich **soll** viel schlafen."
+    ],
+    "table": [
+     [
+      "kommen",
+      "Komm!",
+      "Kommt!",
+      "Kommen Sie!"
+     ],
+     [
+      "nehmen",
+      "Nimm!",
+      "Nehmt!",
+      "Nehmen Sie!"
+     ],
+     [
+      "schlafen",
+      "Schlaf!",
+      "Schlaft!",
+      "Schlafen Sie!"
+     ],
+     [
+      "sein",
+      "Sei!",
+      "Seid!",
+      "Seien Sie!"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "___ Sie im Bett! (bleiben)",
+     "answers": [
+      "Bleiben"
+     ],
+     "hint_pl": "tryb rozkazujący"
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ das Medikament! (nehmen, du)",
+     "answers": [
+      "Nimm"
+     ],
+     "hint_pl": "tryb rozkazujący do „du”"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Der Arzt sagt, ich ___ viel trinken.",
+     "answers": [
+      "soll"
+     ],
+     "hint_pl": "sollen"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Mein Kopf ___ weh.",
+     "options": [
+      "tut",
+      "macht",
+      "ist"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ bitte hier! (warten, Sie)",
+     "options": [
+      "Warten Sie",
+      "Sie warten",
+      "Wartet Sie"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ langsam! (fahren, du)",
+     "options": [
+      "Fahr",
+      "Fähr",
+      "Fahrst"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das Kind ___ Fieber.",
+     "options": [
+      "hat",
+      "ist",
+      "macht"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ ruhig! (sein, du)",
+     "options": [
+      "Sei",
+      "Bist",
+      "Seid"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich gehe ___ Arzt. (zu + dem)",
+     "answers": [
+      "zum"
+     ],
+     "hint_pl": "skrót"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Ich gehe heute zum Arzt.",
+     "translation_pl": "Idę dzisiaj do lekarza."
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Trinken Sie viel Wasser!",
+     "translation_pl": "Proszę pić dużo wody!"
+    }
+   ]
+  },
+  {
+   "id": "a1-14",
+   "title_pl": "Podróż",
+   "words": [
+    {
+     "de": "der Zug",
+     "pl": "pociąg",
+     "form": "die Züge",
+     "example_de": "Der Zug kommt um acht."
+    },
+    {
+     "de": "das Auto",
+     "pl": "samochód",
+     "form": "die Autos",
+     "example_de": "Ich fahre mit dem Auto."
+    },
+    {
+     "de": "der Bus",
+     "pl": "autobus",
+     "form": "die Busse",
+     "example_de": "Der Bus ist voll."
+    },
+    {
+     "de": "das Flugzeug",
+     "pl": "samolot",
+     "form": "die Flugzeuge",
+     "example_de": "Das Flugzeug ist pünktlich."
+    },
+    {
+     "de": "der Flughafen",
+     "pl": "lotnisko",
+     "form": "die Flughäfen",
+     "example_de": "Wir fahren zum Flughafen."
+    },
+    {
+     "de": "die Fahrkarte",
+     "pl": "bilet (na przejazd)",
+     "form": "die Fahrkarten",
+     "example_de": "Ich brauche eine Fahrkarte."
+    },
+    {
+     "de": "der Koffer",
+     "pl": "walizka",
+     "form": "die Koffer",
+     "example_de": "Der Koffer ist schwer."
+    },
+    {
+     "de": "das Hotel",
+     "pl": "hotel",
+     "form": "die Hotels",
+     "example_de": "Das Hotel hat 50 Zimmer."
+    },
+    {
+     "de": "die Reise",
+     "pl": "podróż",
+     "form": "die Reisen",
+     "example_de": "Gute Reise!"
+    },
+    {
+     "de": "der Ausweis",
+     "pl": "dowód tożsamości",
+     "form": "die Ausweise",
+     "example_de": "Hier ist mein Ausweis."
+    },
+    {
+     "de": "abfahren",
+     "pl": "odjeżdżać",
+     "form": "er fährt ab",
+     "example_de": "Der Zug fährt um neun ab."
+    },
+    {
+     "de": "ankommen",
+     "pl": "przyjeżdżać",
+     "form": "er kommt an",
+     "example_de": "Wann kommen wir an?"
+    },
+    {
+     "de": "buchen",
+     "pl": "rezerwować",
+     "form": "er hat gebucht",
+     "example_de": "Ich habe ein Hotel gebucht."
+    },
+    {
+     "de": "fragen",
+     "pl": "pytać",
+     "form": "er hat gefragt",
+     "example_de": "Ich habe den Chef gefragt."
+    },
+    {
+     "de": "antworten",
+     "pl": "odpowiadać",
+     "form": "er hat geantwortet",
+     "example_de": "Er hat nicht geantwortet."
+    },
+    {
+     "de": "finden",
+     "pl": "znajdować, uważać",
+     "form": "er hat gefunden",
+     "example_de": "Ich habe den Schlüssel gefunden."
+    },
+    {
+     "de": "vergessen",
+     "pl": "zapominać",
+     "form": "er hat vergessen",
+     "example_de": "Ich habe den Koffer vergessen."
+    },
+    {
+     "de": "mit",
+     "pl": "z (kim, czym)",
+     "form": null,
+     "example_de": "Ich fahre mit dem Bus."
+    },
+    {
+     "de": "nach",
+     "pl": "do (miasta, kraju); po",
+     "form": null,
+     "example_de": "Wir fahren nach Hamburg."
+    },
+    {
+     "de": "pünktlich",
+     "pl": "punktualny",
+     "form": null,
+     "example_de": "Der Zug ist nie pünktlich."
+    },
+    {
+     "de": "schon",
+     "pl": "już",
+     "form": null,
+     "example_de": "Hast du schon gegessen?"
+    }
+   ],
+   "grammar": {
+    "title_pl": "Czas przeszły Perfekt z „haben”",
+    "paragraphs": [
+     "W mowie potocznej przeszłość tworzysz przez **haben + imiesłów**, a imiesłów stoi na **końcu**: Ich **habe** ein Hotel **gebucht**.",
+     "Regularne: **ge-…-t**: machen → gemacht. Nieregularne: **ge-…-en**, często ze zmianą samogłoski: finden → gefunden.",
+     "Bez „ge-” są czasowniki na be-, ver-, er- i na -ieren: bezahlen → bezahlt, vergessen → vergessen, telefonieren → telefoniert. Po **mit** jest celownik: mit **dem** Zug."
+    ],
+    "table": [
+     [
+      "machen",
+      "gemacht"
+     ],
+     [
+      "kaufen",
+      "gekauft"
+     ],
+     [
+      "einkaufen",
+      "eingekauft"
+     ],
+     [
+      "essen",
+      "gegessen"
+     ],
+     [
+      "trinken",
+      "getrunken"
+     ],
+     [
+      "lesen",
+      "gelesen"
+     ],
+     [
+      "schreiben",
+      "geschrieben"
+     ],
+     [
+      "nehmen",
+      "genommen"
+     ],
+     [
+      "sprechen",
+      "gesprochen"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "Ich habe ein Hotel ___. (buchen)",
+     "answers": [
+      "gebucht"
+     ],
+     "hint_pl": "imiesłów"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Was ___ du gemacht?",
+     "answers": [
+      "hast"
+     ],
+     "hint_pl": "haben"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir haben Fisch ___. (essen)",
+     "answers": [
+      "gegessen"
+     ],
+     "hint_pl": "imiesłów"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich habe die Rechnung ___.",
+     "options": [
+      "bezahlt",
+      "gebezahlt",
+      "bezahlen"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Sie hat eine E-Mail ___.",
+     "options": [
+      "geschrieben",
+      "geschreibt",
+      "schrieben"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich fahre mit ___ Zug.",
+     "options": [
+      "dem",
+      "den",
+      "der"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir fahren ___ Hamburg.",
+     "options": [
+      "nach",
+      "zu",
+      "in"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich habe den Koffer ___. (vergessen)",
+     "answers": [
+      "vergessen"
+     ],
+     "hint_pl": "imiesłów"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Am Samstag habe ich ___. (einkaufen)",
+     "answers": [
+      "eingekauft"
+     ],
+     "hint_pl": "imiesłów"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Ich habe eine Fahrkarte gekauft.",
+     "translation_pl": "Kupiłem bilet."
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Der Zug fährt um neun ab.",
+     "translation_pl": "Pociąg odjeżdża o dziewiątej."
+    }
+   ]
+  },
+  {
+   "id": "a1-15",
+   "title_pl": "Co robiłem wczoraj",
+   "words": [
+    {
+     "de": "ist gegangen",
+     "pl": "poszedł, poszła (gehen)",
+     "form": "gehen",
+     "example_de": "Ich bin nach Hause gegangen."
+    },
+    {
+     "de": "ist gefahren",
+     "pl": "pojechał, pojechała (fahren)",
+     "form": "fahren",
+     "example_de": "Wir sind nach Wien gefahren."
+    },
+    {
+     "de": "ist gekommen",
+     "pl": "przyszedł, przyszła (kommen)",
+     "form": "kommen",
+     "example_de": "Er ist zu spät gekommen."
+    },
+    {
+     "de": "ist geblieben",
+     "pl": "został, została (bleiben)",
+     "form": "bleiben",
+     "example_de": "Ich bin zu Hause geblieben."
+    },
+    {
+     "de": "ist geflogen",
+     "pl": "poleciał, poleciała (fliegen)",
+     "form": "fliegen",
+     "example_de": "Sie ist nach Rom geflogen."
+    },
+    {
+     "de": "ist aufgestanden",
+     "pl": "wstał, wstała (aufstehen)",
+     "form": "aufstehen",
+     "example_de": "Ich bin früh aufgestanden."
+    },
+    {
+     "de": "passieren",
+     "pl": "zdarzyć się",
+     "form": "es ist passiert",
+     "example_de": "Was ist passiert?"
+    },
+    {
+     "de": "ich war",
+     "pl": "byłem, byłam",
+     "form": "wir waren",
+     "example_de": "Ich war gestern im Büro."
+    },
+    {
+     "de": "ich hatte",
+     "pl": "miałem, miałam",
+     "form": "wir hatten",
+     "example_de": "Ich hatte keine Zeit."
+    },
+    {
+     "de": "letzte Woche",
+     "pl": "w zeszłym tygodniu",
+     "form": null,
+     "example_de": "Letzte Woche war ich krank."
+    },
+    {
+     "de": "vor zwei Tagen",
+     "pl": "dwa dni temu",
+     "form": null,
+     "example_de": "Vor zwei Tagen war Montag."
+    },
+    {
+     "de": "der Geburtstag",
+     "pl": "urodziny",
+     "form": "die Geburtstage",
+     "example_de": "Alles Gute zum Geburtstag!"
+    },
+    {
+     "de": "die Party",
+     "pl": "impreza",
+     "form": "die Partys",
+     "example_de": "Die Party war super."
+    },
+    {
+     "de": "das Geschenk",
+     "pl": "prezent",
+     "form": "die Geschenke",
+     "example_de": "Das Geschenk ist für dich."
+    },
+    {
+     "de": "die Leute",
+     "pl": "ludzie",
+     "form": "tylko liczba mnoga",
+     "example_de": "Die Leute waren nett."
+    },
+    {
+     "de": "feiern",
+     "pl": "świętować",
+     "form": "er hat gefeiert",
+     "example_de": "Wir haben lange gefeiert."
+    },
+    {
+     "de": "besuchen",
+     "pl": "odwiedzać",
+     "form": "er hat besucht",
+     "example_de": "Ich habe meine Eltern besucht."
+    },
+    {
+     "de": "zuerst",
+     "pl": "najpierw",
+     "form": null,
+     "example_de": "Zuerst haben wir gegessen."
+    },
+    {
+     "de": "danach",
+     "pl": "następnie",
+     "form": null,
+     "example_de": "Danach sind wir ins Kino gegangen."
+    },
+    {
+     "de": "endlich",
+     "pl": "wreszcie",
+     "form": null,
+     "example_de": "Endlich ist Wochenende!"
+    },
+    {
+     "de": "lange",
+     "pl": "długo",
+     "form": null,
+     "example_de": "Hast du lange gewartet?"
+    }
+   ],
+   "grammar": {
+    "title_pl": "Perfekt z „sein”, war i hatte",
+    "paragraphs": [
+     "Czasowniki **ruchu** z miejsca na miejsce (gehen, fahren, fliegen, kommen) i **zmiany stanu** (aufstehen) tworzą Perfekt z **sein**. Tak samo bleiben, sein i passieren.",
+     "Ich **bin** nach Hause **gegangen**, ale: Ich **habe** zu Hause **gegessen**.",
+     "Dla sein i haben używasz prostszej formy: ich **war** (byłem), ich **hatte** (miałem)."
+    ],
+    "table": [
+     [
+      "ich war",
+      "ich hatte"
+     ],
+     [
+      "du warst",
+      "du hattest"
+     ],
+     [
+      "er/sie war",
+      "er/sie hatte"
+     ],
+     [
+      "wir waren",
+      "wir hatten"
+     ],
+     [
+      "ihr wart",
+      "ihr hattet"
+     ],
+     [
+      "Sie waren",
+      "Sie hatten"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "Ich ___ nach Hause gegangen.",
+     "answers": [
+      "bin"
+     ],
+     "hint_pl": "haben czy sein?"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir ___ lange gefeiert.",
+     "answers": [
+      "haben"
+     ],
+     "hint_pl": "haben czy sein?"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Gestern ___ ich krank. (sein, przeszły)",
+     "answers": [
+      "war"
+     ],
+     "hint_pl": "Präteritum"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Sie ___ nach Rom geflogen.",
+     "options": [
+      "ist",
+      "hat",
+      "war"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich ___ keine Zeit. (przeszły)",
+     "options": [
+      "hatte",
+      "war",
+      "hatten"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wann bist du ___?",
+     "options": [
+      "aufgestanden",
+      "aufgesteht",
+      "gestanden auf"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er ___ meine Eltern besucht.",
+     "options": [
+      "hat",
+      "ist",
+      "war"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ ihr gestern zu Hause?",
+     "options": [
+      "Wart",
+      "Waren",
+      "Hattet"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Was ___ passiert?",
+     "answers": [
+      "ist"
+     ],
+     "hint_pl": "haben czy sein?"
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Gestern bin ich zu Hause geblieben.",
+     "translation_pl": "Wczoraj zostałem w domu."
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Wir sind ins Kino gegangen.",
+     "translation_pl": "Poszliśmy do kina."
+    }
+   ]
+  },
+  {
+   "id": "a1-16",
+   "title_pl": "Ubrania i pogoda",
+   "words": [
+    {
+     "de": "das Wetter",
+     "pl": "pogoda",
+     "form": null,
+     "example_de": "Das Wetter ist heute schön."
+    },
+    {
+     "de": "die Sonne",
+     "pl": "słońce",
+     "form": null,
+     "example_de": "Die Sonne scheint."
+    },
+    {
+     "de": "der Regen",
+     "pl": "deszcz",
+     "form": null,
+     "example_de": "Der Regen ist kalt."
+    },
+    {
+     "de": "regnen",
+     "pl": "padać (o deszczu)",
+     "form": "es regnet",
+     "example_de": "Es regnet schon wieder."
+    },
+    {
+     "de": "der Schnee",
+     "pl": "śnieg",
+     "form": null,
+     "example_de": "Im Winter gibt es viel Schnee."
+    },
+    {
+     "de": "warm",
+     "pl": "ciepły",
+     "form": null,
+     "example_de": "Heute ist es warm."
+    },
+    {
+     "de": "kalt",
+     "pl": "zimny",
+     "form": null,
+     "example_de": "Mir ist kalt."
+    },
+    {
+     "de": "der Sommer",
+     "pl": "lato",
+     "form": "die Sommer",
+     "example_de": "Der Sommer war heiß."
+    },
+    {
+     "de": "der Winter",
+     "pl": "zima",
+     "form": "die Winter",
+     "example_de": "Der Winter ist lang."
+    },
+    {
+     "de": "die Hose",
+     "pl": "spodnie",
+     "form": "die Hosen",
+     "example_de": "Die Hose ist zu lang."
+    },
+    {
+     "de": "das Hemd",
+     "pl": "koszula",
+     "form": "die Hemden",
+     "example_de": "Das Hemd passt dir gut."
+    },
+    {
+     "de": "die Jacke",
+     "pl": "kurtka",
+     "form": "die Jacken",
+     "example_de": "Ich brauche eine Jacke."
+    },
+    {
+     "de": "der Schuh",
+     "pl": "but",
+     "form": "die Schuhe",
+     "example_de": "Die Schuhe sind bequem."
+    },
+    {
+     "de": "das Kleid",
+     "pl": "sukienka",
+     "form": "die Kleider",
+     "example_de": "Das Kleid gefällt mir."
+    },
+    {
+     "de": "tragen",
+     "pl": "nosić",
+     "form": "er trägt",
+     "example_de": "Er trägt ein blaues Hemd."
+    },
+    {
+     "de": "gefallen",
+     "pl": "podobać się",
+     "form": "es gefällt",
+     "example_de": "Die Jacke gefällt mir."
+    },
+    {
+     "de": "passen",
+     "pl": "pasować",
+     "form": "es passt",
+     "example_de": "Die Hose passt mir nicht."
+    },
+    {
+     "de": "gehören",
+     "pl": "należeć do",
+     "form": "es gehört",
+     "example_de": "Das Buch gehört meinem Bruder."
+    },
+    {
+     "de": "rot",
+     "pl": "czerwony",
+     "form": null,
+     "example_de": "Die Jacke ist rot."
+    },
+    {
+     "de": "blau",
+     "pl": "niebieski",
+     "form": null,
+     "example_de": "Der Himmel ist blau."
+    },
+    {
+     "de": "schwarz",
+     "pl": "czarny",
+     "form": null,
+     "example_de": "Die Schuhe sind schwarz."
+    },
+    {
+     "de": "bequem",
+     "pl": "wygodny",
+     "form": null,
+     "example_de": "Das Sofa ist bequem."
+    }
+   ],
+   "grammar": {
+    "title_pl": "Mir, dir, ihm: czasowniki z celownikiem",
+    "paragraphs": [
+     "**gefallen, passen, gehören, helfen, danken** łączą się z celownikiem: Die Jacke gefällt **mir** (podoba mi się).",
+     "Celownik rzeczownika: der/das → **dem**, die → **der**, mein → **meinem / meiner**.",
+     "O pogodzie mówisz z **es**: **Es** regnet. **Es** ist kalt. Ale o sobie: **Mir** ist kalt (zimno mi)."
+    ],
+    "table": [
+     [
+      "ich → mir",
+      "wir → uns"
+     ],
+     [
+      "du → dir",
+      "ihr → euch"
+     ],
+     [
+      "er → ihm",
+      "sie (oni) → ihnen"
+     ],
+     [
+      "sie (ona) → ihr",
+      "Sie → Ihnen"
+     ]
+    ]
+   },
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "Die Jacke gefällt ___. (ich)",
+     "answers": [
+      "mir"
+     ],
+     "hint_pl": "celownik"
+    },
+    {
+     "kind": "gap",
+     "prompt": "Passt ___ die Hose? (du)",
+     "answers": [
+      "dir"
+     ],
+     "hint_pl": "celownik"
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ regnet.",
+     "answers": [
+      "Es"
+     ],
+     "hint_pl": "pogoda"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das Buch gehört ___ Bruder.",
+     "options": [
+      "meinem",
+      "meinen",
+      "mein"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Gefällt ___ das Hotel, Herr Braun?",
+     "options": [
+      "Ihnen",
+      "Sie",
+      "Ihr"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er ___ ein Hemd.",
+     "options": [
+      "trägt",
+      "tragt",
+      "tragen"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "choice",
+     "prompt": "Zimno mi:",
+     "options": [
+      "Mir ist kalt.",
+      "Ich bin kalt.",
+      "Ich habe kalt."
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich helfe ___. (er)",
+     "answers": [
+      "ihm"
+     ],
+     "hint_pl": "celownik"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Die Schuhe ___ mir.",
+     "options": [
+      "gefallen",
+      "gefällt",
+      "gefalle"
+     ],
+     "correct_index": 0
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Das Wetter ist heute schön.",
+     "translation_pl": "Pogoda jest dziś ładna."
+    },
+    {
+     "kind": "order",
+     "sentence_de": "Die Hose passt mir nicht.",
+     "translation_pl": "Te spodnie na mnie nie pasują."
+    }
+   ]
+  }
+ ],
+ "syllabus": {
+  "A2": [
+   {
+    "topic_pl": "Moja historia i doświadczenia",
+    "grammar_pl": "Perfekt wszystkich czasowników, powtórka"
+   },
+   {
+    "topic_pl": "Mieszkanie i przeprowadzka",
+    "grammar_pl": "Przyimki zmienne: wo? z Dativem, wohin? z Akkusativem"
+   },
+   {
+    "topic_pl": "Plany i marzenia",
+    "grammar_pl": "Czas przyszły werden, würde gern"
+   },
+   {
+    "topic_pl": "Opis ludzi",
+    "grammar_pl": "Odmiana przymiotnika po ein i der (Nominativ, Akkusativ)"
+   },
+   {
+    "topic_pl": "Porównania i zakupy",
+    "grammar_pl": "Stopniowanie: größer als, am größten"
+   },
+   {
+    "topic_pl": "Zdrowie i styl życia",
+    "grammar_pl": "Zdania z weil i dass"
+   },
+   {
+    "topic_pl": "W pracy: telefony i terminy",
+    "grammar_pl": "Uprzejme prośby: könnten, würden, hätte gern"
+   },
+   {
+    "topic_pl": "Podróże i problemy w drodze",
+    "grammar_pl": "Zdania z wenn; als kontra wenn"
+   },
+   {
+    "topic_pl": "Zwyczaje i święta",
+    "grammar_pl": "Celownik i biernik w jednym zdaniu"
+   },
+   {
+    "topic_pl": "Media i technika",
+    "grammar_pl": "Czasowniki zwrotne: sich freuen, sich interessieren"
+   },
+   {
+    "topic_pl": "Bank, urząd, formularze",
+    "grammar_pl": "Czasowniki z przyimkiem: warten auf, sich freuen auf"
+   },
+   {
+    "topic_pl": "Dzieciństwo i szkoła",
+    "grammar_pl": "Präteritum czasowników modalnych"
+   },
+   {
+    "topic_pl": "Środowisko i miasto",
+    "grammar_pl": "Pytania pośrednie: ob, wann, wie"
+   },
+   {
+    "topic_pl": "Powtórka do egzaminu A2",
+    "grammar_pl": "Szyk zdania i spójniki: deshalb, trotzdem"
+   }
+  ],
+  "B1": [
+   {
+    "topic_pl": "Relacje i przyjaźń",
+    "grammar_pl": "Zdania względne: der, die, das"
+   },
+   {
+    "topic_pl": "Kariera i rozmowa o pracę",
+    "grammar_pl": "Präteritum czasowników regularnych i nieregularnych"
+   },
+   {
+    "topic_pl": "Pieniądze i konsumpcja",
+    "grammar_pl": "Zdania celowe: um … zu, damit"
+   },
+   {
+    "topic_pl": "Zdrowy tryb życia",
+    "grammar_pl": "Bezokolicznik z zu"
+   },
+   {
+    "topic_pl": "Opinie i dyskusja",
+    "grammar_pl": "Konjunktiv II: hätte, wäre, würde"
+   },
+   {
+    "topic_pl": "Wiadomości i media",
+    "grammar_pl": "Strona bierna (Passiv) w czasie teraźniejszym"
+   },
+   {
+    "topic_pl": "Uczenie się przez całe życie",
+    "grammar_pl": "Zdania z obwohl, trotzdem"
+   },
+   {
+    "topic_pl": "Podróże i kultury",
+    "grammar_pl": "Dopełniacz (Genitiv) i przyimki wegen, während, trotz"
+   },
+   {
+    "topic_pl": "Ekologia",
+    "grammar_pl": "Passiv w czasie przeszłym i z modalnymi"
+   },
+   {
+    "topic_pl": "Technologia w domu i pracy",
+    "grammar_pl": "Spójniki podwójne: sowohl … als auch, je … desto"
+   },
+   {
+    "topic_pl": "Reklamacja i formalny list",
+    "grammar_pl": "Zwroty formalne i szyk w listach"
+   },
+   {
+    "topic_pl": "Historia i wspomnienia",
+    "grammar_pl": "Plusquamperfekt, nachdem, bevor"
+   },
+   {
+    "topic_pl": "Miasto przyszłości",
+    "grammar_pl": "Czas przyszły i przypuszczenia: wohl, wahrscheinlich"
+   },
+   {
+    "topic_pl": "Emocje i konflikty",
+    "grammar_pl": "Czasowniki z przyimkami, worauf, darauf"
+   },
+   {
+    "topic_pl": "Prezentacja na znany temat",
+    "grammar_pl": "Struktura prezentacji i łączniki"
+   },
+   {
+    "topic_pl": "Powtórka do egzaminu B1",
+    "grammar_pl": "Przegląd szyku zdania i przypadków"
+   }
+  ],
+  "B2": [
+   {
+    "topic_pl": "Świat pracy i globalizacja",
+    "grammar_pl": "Rzeczowniki odczasownikowe i styl nominalny"
+   },
+   {
+    "topic_pl": "Finanse firmy i raporty",
+    "grammar_pl": "Opis wykresów i zmian liczb"
+   },
+   {
+    "topic_pl": "Negocjacje i spotkania",
+    "grammar_pl": "Konjunktiv II czasu przeszłego: hätte gemacht"
+   },
+   {
+    "topic_pl": "Komunikacja i nieporozumienia",
+    "grammar_pl": "Mowa zależna: Konjunktiv I"
+   },
+   {
+    "topic_pl": "Nauka i badania",
+    "grammar_pl": "Imiesłowy jako przymiotniki: steigend, gestiegen"
+   },
+   {
+    "topic_pl": "Zdrowie i psychologia",
+    "grammar_pl": "Zdania z indem, dadurch dass, sodass"
+   },
+   {
+    "topic_pl": "Media i wiarygodność",
+    "grammar_pl": "Modalne w znaczeniu przypuszczenia: dürfte, müsste"
+   },
+   {
+    "topic_pl": "Migracja i społeczeństwo",
+    "grammar_pl": "Zamienniki strony biernej: lassen, sein zu, -bar"
+   },
+   {
+    "topic_pl": "Klimat i energia",
+    "grammar_pl": "Rozbudowane przydawki"
+   },
+   {
+    "topic_pl": "Sztuka i kultura",
+    "grammar_pl": "Zdania względne z was, wo, wessen"
+   },
+   {
+    "topic_pl": "Polityka i zaangażowanie",
+    "grammar_pl": "Stałe połączenia rzeczownik + czasownik"
+   },
+   {
+    "topic_pl": "Prawo konsumenta i skargi",
+    "grammar_pl": "Styl formalny: E-Mail i Forumsbeitrag"
+   },
+   {
+    "topic_pl": "Edukacja i kompetencje",
+    "grammar_pl": "Spójniki: falls, sofern, es sei denn"
+   },
+   {
+    "topic_pl": "Transport i mobilność",
+    "grammar_pl": "Partykuły: doch, ja, eben, mal"
+   },
+   {
+    "topic_pl": "Wystąpienie i dyskusja",
+    "grammar_pl": "Argumentacja: einerseits … andererseits"
+   },
+   {
+    "topic_pl": "Powtórka do egzaminu B2",
+    "grammar_pl": "Przegląd konstrukcji i typowych błędów"
+   }
+  ],
+  "C1": [
+   {
+    "topic_pl": "Język i tożsamość",
+    "grammar_pl": "Niuanse trybu przypuszczającego"
+   },
+   {
+    "topic_pl": "Gospodarka i rynki finansowe",
+    "grammar_pl": "Styl nominalny w tekstach fachowych"
+   },
+   {
+    "topic_pl": "Etyka w biznesie",
+    "grammar_pl": "Zdania z ohne dass, anstatt dass"
+   },
+   {
+    "topic_pl": "Nauka i postęp",
+    "grammar_pl": "Rozwinięte konstrukcje imiesłowowe"
+   },
+   {
+    "topic_pl": "Społeczeństwo cyfrowe",
+    "grammar_pl": "Subiektywne użycie sollen i wollen"
+   },
+   {
+    "topic_pl": "Historia Niemiec",
+    "grammar_pl": "Präteritum w narracji"
+   },
+   {
+    "topic_pl": "Literatura i recenzja",
+    "grammar_pl": "Środki stylistyczne i idiomy"
+   },
+   {
+    "topic_pl": "Debata publiczna",
+    "grammar_pl": "Retoryka i kontrargument"
+   },
+   {
+    "topic_pl": "Prawo i administracja",
+    "grammar_pl": "Język urzędowy"
+   },
+   {
+    "topic_pl": "Psychologia decyzji",
+    "grammar_pl": "Spójność tekstu: łączniki zaawansowane"
+   },
+   {
+    "topic_pl": "Streszczenie wykładu",
+    "grammar_pl": "Notowanie i parafraza"
+   },
+   {
+    "topic_pl": "Powtórka do egzaminu C1",
+    "grammar_pl": "Rejestr, precyzja, typowe błędy"
+   }
+  ]
+ }
+}
