@@ -77,6 +77,17 @@ function Get-PhoneSerial {
     return $serial
 }
 
+function Get-Sha256([string] $Path) {
+    # Get-FileHash is missing when a program started from PowerShell 7 starts Windows PowerShell.
+    $stream = [IO.File]::OpenRead($Path)
+    try {
+        $hash = [Security.Cryptography.SHA256]::Create().ComputeHash($stream)
+        return [BitConverter]::ToString($hash) -replace '-'
+    } finally {
+        $stream.Dispose()
+    }
+}
+
 function Get-ReleaseApk {
     $address = if ($Tag) { "$Api/releases/tags/$Tag" } else { "$Api/releases/latest" }
     try {
@@ -103,8 +114,7 @@ function Get-ReleaseApk {
     $expected = Get-Content "$path.sums" |
         Where-Object { ($_ -split '\s+', 2)[1] -eq $file.name } |
         ForEach-Object { ($_ -split '\s+', 2)[0] }
-    $actual = (Get-FileHash -Path $path -Algorithm SHA256).Hash
-    if ($actual -ne $expected) {
+    if ((Get-Sha256 $path) -ne $expected) {
         Remove-Item $path
         Stop-WithAdvice 'Suma SHA-256 się nie zgadza, więc plik został usunięty. Spróbuj ponownie.'
     }
