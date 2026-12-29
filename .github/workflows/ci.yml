@@ -19,7 +19,6 @@ env:
 
 jobs:
   checks:
-    name: Tests (${{ matrix.system }})
     # The push has already checked a branch of this repository.
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.fork
     strategy:
