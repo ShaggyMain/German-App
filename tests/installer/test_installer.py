@@ -17,7 +17,7 @@ from trasa_storage.diagnostics import LaunchLog
 PROGRAM = Path(os.environ["LOCALAPPDATA"], "Programs", "Trasa")
 ROAMING = Path(os.environ["APPDATA"])
 SHORTCUT = ROAMING / "Microsoft/Windows/Start Menu/Programs/Trasa.lnk"
-DATABASE = ROAMING / "ShaggyMain/Trasa/probes.db"
+DATABASE = ROAMING / "ShaggyMain/Trasa/data/probes.db"
 
 
 def run_silently(program: Path) -> None:

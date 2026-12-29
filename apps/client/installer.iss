@@ -5,7 +5,7 @@
 ;
 ; The result is apps/client/build/installer/trasa-setup.exe. It installs Trasa for the
 ; current user, without administrator rights. The user's data lives in
-; %APPDATA%\ShaggyMain\Trasa: an update and an uninstall leave it alone.
+; %APPDATA%\ShaggyMain\Trasa\data: an update and an uninstall leave it alone.
 ; Based on the script from the Flet documentation, publish/windows.
 
 #define AppExe "trasa.exe"
@@ -39,6 +39,9 @@ DisableProgramGroupPage=yes
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 MinVersion=10.0
+; An update closes Trasa when it is open, even if it does not answer. It may do so at any
+; moment, because the application writes every answer to the database at once.
+CloseApplications=force
 WizardStyle=modern dynamic
 SetupIconFile=build\flutter\windows\runner\resources\app_icon.ico
 SolidCompression=yes
