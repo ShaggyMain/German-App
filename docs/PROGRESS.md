@@ -2,7 +2,7 @@
 
 Zakres, zadania i pliki każdego etapu opisuje `docs/SPEC.md`, sekcja 16. Tutaj zapisujemy tylko to, co jest zrobione i co ustalono.
 
-**Stan na 29.12.2026:** dokumenty startowe gotowe, plan etapu 1 zatwierdzony. Trwa etap 1.
+**Stan na 29.12.2026:** trwa etap 1. Aplikacja z ekranem prób, testy i budowanie są napisane. Zostały CI na GitHub oraz próby na telefonie i na Windows według `docs/spike.md`.
 
 | Etap | Godziny | Kamień milowy | Stan |
 |---|---:|---|---|
@@ -109,7 +109,7 @@ Pytania z `docs/SPEC.md`, sekcja 21.
 - **Nazwy techniczne:** `bundle_id` to tożsamość aplikacji na Androidzie, a `company` i `product` wyznaczają folder danych na Windows (`%APPDATA%\<company>\<product>`). Po ich zmianie aplikacja startuje z pustą bazą. „Trasa” to nazwa robocza, więc ostateczną trzeba wybrać przed etapem 4, kiedy pojawią się prawdziwe dane.
 - **Zamknięcie okna** kończy proces od razu, bez sprzątania. Odpowiedź musi być w bazie, zanim pojawi się następne ćwiczenie.
 - **Sieć lokalna:** domyślny `targetSdk` to 36, czyli tyle, ile zakłada sekcja 10.5 specyfikacji. Ustawiamy go jawnie.
-- **Jeszcze nie sprawdzone:** pełne budowanie APK i działanie na telefonie.
+- **Pełne budowanie APK:** działa, także z własnym kluczem podpisu. Wyniki są w `docs/spike.md`.
 
 ## Co wziąć z VectorMind
 
@@ -140,3 +140,4 @@ Plik ma 16 lekcji, 338 haseł i 176 ćwiczeń, tak jak podaje specyfikacja. Przy
 
 - **29.12.2026:** zapisano specyfikację bez sekcji 19, treść A1, `CLAUDE.md`, ADR 001–008 i ten plik. Zebrano odpowiedzi z sekcji 21, przejrzano VectorMind i przyjęto ADR 009.
 - **29.12.2026:** Michał zatwierdził plan etapu 1, razem ze stałym kluczem podpisu od pierwszego APK, nazwami `io.github.shaggymain.trasa` (Android) i `%APPDATA%\ShaggyMain\Trasa` (Windows) oraz pakietami `core` i `storage` już w etapie 1.
+- **29.12.2026:** napisano ekran dziesięciu prób z raportem do skopiowania, serwer prób, skrypt instalacji na telefonie, narzędzie do klucza podpisu, testy oraz workflow `ci.yml` i `build.yml`. Dodano pliki licencji z ADR 007 i opis w README.
