@@ -43,6 +43,10 @@ TOUCH_HEIGHT = 48
 CONTENT_WIDTH = 720
 RECORDING_SECONDS = 3
 SAMPLE_SOUND = "probe.mp3"  # in apps/client/assets
+SERVER_HELP = (
+    "Najpierw uruchom na komputerze, w folderze projektu, polecenie "
+    "„uv run python tools/probe_server.py”. Pokaże ono adres i odcisk."
+)
 
 # Every status has its own icon and text, so colour is never the only signal.
 _BADGES = {
@@ -183,8 +187,8 @@ class DiagnosticsScreen:
         self._copy.disabled = True
         self._address = ft.TextField(
             label="Adres z ekranu komputera",
-            hint_text="192.168.1.20:8443",
-            helper="Adres wpisze też próba 7.",
+            hint_text="na przykład 192.168.1.20",
+            helper="Próba 7 może znaleźć adres sama.",
             autocorrect=False,
             enable_suggestions=False,
             # Leave room for the button below the field when the keyboard is open.
@@ -238,6 +242,7 @@ class DiagnosticsScreen:
             ],
             5: [button("Nagraj głos", partial(self._run, 5, self._record), ft.Icons.MIC)],
             6: [
+                ft.Text(SERVER_HELP, selectable=True),
                 self._address,
                 button("Połącz", partial(self._run, 6, self._connect), ft.Icons.LINK),
             ],
@@ -391,11 +396,17 @@ class DiagnosticsScreen:
     async def _discover(self) -> None:
         card = self._cards[7]
         card.show(ProbeResult(ProbeStatus.IN_PROGRESS, "Szukanie potrwa kilka sekund"))
-        discoveries = await asyncio.to_thread(network.discover)
+        discoveries = await asyncio.to_thread(network.discover, self._typed_address())
         address = next((found.address for found in discoveries if found.address), None)
         if address:
             self._address.value = str(address)
         card.show(network.judge_discovery(discoveries))
+
+    def _typed_address(self) -> network.HostAddress | None:
+        try:
+            return network.HostAddress.parse(self._address.value or "")
+        except network.NetworkProbeError:
+            return None
 
     async def _load_speech(self) -> None:
         warning = "Ładowanie. Jeśli aplikacja się zamknie, próba jest niezaliczona."

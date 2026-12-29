@@ -13,7 +13,15 @@ from dataclasses import dataclass
 from queue import Empty, SimpleQueue
 from typing import Self
 
-from zeroconf import IPVersion, ServiceBrowser, ServiceStateChange, Zeroconf
+from zeroconf import (
+    DNSQuestionType,
+    InterfaceChoice,
+    IPVersion,
+    ServiceBrowser,
+    ServiceInfo,
+    ServiceStateChange,
+    Zeroconf,
+)
 
 from trasa_core.diagnostics import ProbeResult, ProbeStatus, format_decimal
 from trasa_core.probe_protocol import (
@@ -26,6 +34,7 @@ from trasa_core.probe_protocol import (
 
 TIMEOUT_SECONDS = 5.0
 DISCOVERY_SECONDS = 4.0
+INFO_TIMEOUT_MS = 3000
 _MAX_BODY_BYTES = 10_000
 
 
@@ -160,44 +169,78 @@ def _explain(error: OSError) -> NetworkProbeError:
 
 
 @dataclass(frozen=True, slots=True)
-class Discovery:
-    """Result of asking the local network in one of two ways."""
+class Search:
+    """One way of asking for the probe server."""
 
-    method: str
+    name: str
+    unicast: bool = True
+    interfaces: InterfaceChoice = InterfaceChoice.All
+    host: str | None = None
+
+
+@dataclass(frozen=True, slots=True)
+class Discovery:
+    """What one search found, or why it found nothing."""
+
+    search: Search
     address: HostAddress | None
     seconds: float
+    problem: str = "brak odpowiedzi"
 
 
-def discover() -> tuple[Discovery, ...]:
-    """Ask for the probe server in both ways at the same time.
+# A direct answer comes back to the port that asked, so it needs no special permission.
+# A multicast answer goes to everyone, and some phones drop it to save the battery.
+SEARCHES: tuple[Search, ...] = (
+    Search("odpowiedź bezpośrednia"),
+    Search("przez domyślną kartę sieciową", interfaces=InterfaceChoice.Default),
+    Search("multicast", unicast=False),
+)
 
-    A direct answer comes back to the port that asked, so it needs no special permission.
-    A multicast answer goes to everyone, and some phones drop it to save the battery.
-    Stage 5 will use whichever works on the real phone.
+
+def discover(known: HostAddress | None = None) -> tuple[Discovery, ...]:
+    """Ask for the probe server in every way at the same time.
+
+    Stage 5 will use whichever way works on the real phone. When nothing answers, a question
+    sent straight to the known address shows what is in the way. It comes last, because the
+    server may answer it to the whole network, and that would look like a successful search.
     """
-    methods = (("odpowiedź bezpośrednia", True), ("multicast", False))
-    with ThreadPoolExecutor(len(methods)) as pool:
-        return tuple(pool.map(lambda method: _look_for_server(*method), methods))
+    with ThreadPoolExecutor(len(SEARCHES)) as pool:
+        found = tuple(pool.map(_look_for_server, SEARCHES))
+    if known is None or any(discovery.address for discovery in found):
+        return found
+    straight = Search(
+        "pytanie wprost do komputera", interfaces=InterfaceChoice.Default, host=known.host
+    )
+    return (*found, _look_for_server(straight))
 
 
 def judge_discovery(discoveries: Sequence[Discovery]) -> ProbeResult:
-    """Probe 7: one working way is enough."""
+    """Probe 7: one way that needs no address is enough."""
     details = tuple(
-        f"{found.method}: "
-        + (f"{format_decimal(found.seconds)} s" if found.address else "brak odpowiedzi")
+        f"{found.search.name}: "
+        + (f"{format_decimal(found.seconds)} s" if found.address else found.problem)
         for found in discoveries
     )
-    if any(found.address for found in discoveries):
+    if any(found.address for found in discoveries if not found.search.host):
         summary = "Komputer znaleziony, adres jest wpisany w próbie 6"
         return ProbeResult(ProbeStatus.PASSED, summary, details)
-    return ProbeResult(
-        ProbeStatus.FAILED,
-        "Nie widać komputera. Uruchom na nim tools/probe_server.py albo wpisz adres w próbie 6.",
-        details,
-    )
+    straight = next((found for found in discoveries if found.search.host), None)
+    if straight is None:
+        summary = "Nie widać komputera. Połącz się z nim w próbie 6 i szukaj jeszcze raz."
+    elif straight.address:
+        summary = (
+            "Komputer odpowiada tylko na pytanie wprost. "
+            "Pytań do całej sieci nie przepuszcza router albo telefon."
+        )
+    else:
+        summary = (
+            "Komputer nie odpowiada nawet na pytanie wprost. "
+            "Jeśli próba 6 działa, zatrzymuje je zapora Windows."
+        )
+    return ProbeResult(ProbeStatus.FAILED, summary, details)
 
 
-def _look_for_server(method: str, unicast: bool) -> Discovery:
+def _look_for_server(search: Search) -> Discovery:
     names: SimpleQueue[str] = SimpleQueue()
 
     def on_change(
@@ -206,18 +249,26 @@ def _look_for_server(method: str, unicast: bool) -> Discovery:
         if state_change is ServiceStateChange.Added:
             names.put(name)
 
+    # The server answers every question that asks for a direct answer. Of equal multicast
+    # questions it answers only the first one in a second.
+    question = DNSQuestionType.QU if search.unicast else None
     started = time.monotonic()
     address = None
+    problem = "brak odpowiedzi"
     try:
-        with Zeroconf(unicast=unicast, use_asyncio=False) as zeroconf:
-            ServiceBrowser(zeroconf, SERVICE_TYPE, handlers=[on_change])
-            name = names.get(timeout=DISCOVERY_SECONDS)
-            info = zeroconf.get_service_info(SERVICE_TYPE, name)
-            if info and info.port:
+        with Zeroconf(search.interfaces, unicast=search.unicast, use_asyncio=False) as zeroconf:
+            ServiceBrowser(
+                zeroconf, SERVICE_TYPE, [on_change], addr=search.host, question_type=question
+            )
+            info = ServiceInfo(SERVICE_TYPE, names.get(timeout=DISCOVERY_SECONDS))
+            if info.request(zeroconf, INFO_TIMEOUT_MS, question, search.host) and info.port:
                 address = _first_reachable(info.parsed_addresses(IPVersion.V4Only), info.port)
-    except (Empty, OSError):
-        address = None
-    return Discovery(method, address, time.monotonic() - started)
+                problem = "komputer odpowiada, ale nie przyjmuje połączeń"
+    except Empty:
+        pass
+    except (OSError, RuntimeError) as error:  # RuntimeError: the system shows no network card
+        problem = f"błąd: {error}"
+    return Discovery(search, address, time.monotonic() - started, problem)
 
 
 def _first_reachable(hosts: Sequence[str], port: int) -> HostAddress | None:
