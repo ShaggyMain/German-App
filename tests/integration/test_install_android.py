@@ -100,13 +100,12 @@ def release(tmp_path: Path) -> Iterator[tuple[str, Path]]:
     with ThreadingHTTPServer(("127.0.0.1", 0), handler) as server:
         address = f"http://127.0.0.1:{server.server_port}"
         apk = b"imitation of an APK" * 1000
-        (folder / "trasa-0.1.0.apk").write_bytes(apk)
+        (folder / "trasa.apk").write_bytes(apk)
         (folder / "SHA256SUMS.txt").write_text(
-            f"{'0' * 64}  trasa-0.1.0-windows.zip\n"
-            f"{hashlib.sha256(apk).hexdigest()}  trasa-0.1.0.apk\n",
+            f"{'0' * 64}  trasa-setup.exe\n{hashlib.sha256(apk).hexdigest()}  trasa.apk\n",
             encoding="utf-8",
         )
-        names = ("SHA256SUMS.txt", "trasa-0.1.0-windows.zip", "trasa-0.1.0.apk")
+        names = ("SHA256SUMS.txt", "trasa-setup.exe", "trasa.apk")
         assets = [{"name": name, "browser_download_url": f"{address}/{name}"} for name in names]
         (folder / "releases/latest").write_text(
             json.dumps({"tag_name": "v0.1.0", "assets": assets}), encoding="utf-8"
@@ -150,14 +149,14 @@ def test_the_latest_release_is_checked_and_installed(
     assert result.returncode == 0, result.stdout + result.stderr
     assert "Suma SHA-256 się zgadza." in result.stdout
     installed = Path(adb_calls(calls)[1][-1])
-    assert installed.name == "trasa-0.1.0.apk"
-    assert installed.read_bytes() == (release[1] / "trasa-0.1.0.apk").read_bytes()
+    assert installed.name == "trasa.apk"
+    assert installed.read_bytes() == (release[1] / "trasa.apk").read_bytes()
 
 
 def test_a_damaged_download_is_never_installed(
     install: Installer, calls: Path, release: tuple[str, Path]
 ) -> None:
-    (release[1] / "trasa-0.1.0.apk").write_bytes(b"damaged")
+    (release[1] / "trasa.apk").write_bytes(b"damaged")
 
     result = install("-Api", release[0])
 

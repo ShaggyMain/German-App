@@ -121,15 +121,37 @@ def test_wrong_addresses_are_explained(typed: str) -> None:
         HostAddress.parse(typed)
 
 
-def test_discovery_without_a_server_says_what_to_do() -> None:
-    result = network.judge_discovery([network.Discovery("multicast", None, 4.0)])
-
-    assert result.status is ProbeStatus.FAILED
-    assert "probe_server.py" in result.summary
-    assert result.details == ("multicast: brak odpowiedzi",)
+def discovery(host: str | None = None, *, found: bool = False) -> network.Discovery:
+    address = HostAddress("192.168.1.20") if found else None
+    return network.Discovery(network.Search("sposób", host=host), address, 0.52)
 
 
-def test_discovery_finds_the_announced_server(monkeypatch: pytest.MonkeyPatch) -> None:
+@pytest.mark.parametrize(
+    ("discoveries", "status", "summary"),
+    [
+        ([discovery(), discovery(found=True)], ProbeStatus.PASSED, "Komputer znaleziony"),
+        ([discovery()], ProbeStatus.FAILED, "Połącz się z nim w próbie 6"),
+        (
+            [discovery(), discovery("192.168.1.20", found=True)],
+            ProbeStatus.FAILED,
+            "nie przepuszcza router albo telefon",
+        ),
+        ([discovery(), discovery("192.168.1.20")], ProbeStatus.FAILED, "zapora Windows"),
+    ],
+)
+def test_discovery_says_what_is_in_the_way(
+    discoveries: list[network.Discovery], status: ProbeStatus, summary: str
+) -> None:
+    result = network.judge_discovery(discoveries)
+
+    assert result.status is status
+    assert summary in result.summary
+    assert result.details[0] == "sposób: brak odpowiedzi"
+
+
+@pytest.fixture
+def announced_server(monkeypatch: pytest.MonkeyPatch) -> Iterator[HostAddress]:
+    """A probe server that announces itself like the one on the computer."""
     addresses = probe_server.local_addresses()
     if not addresses:
         pytest.skip("this computer is not in any network")
@@ -140,7 +162,41 @@ def test_discovery_finds_the_announced_server(monkeypatch: pytest.MonkeyPatch) -
         probe_server.running_server() as running,
         probe_server.announced(addresses, running.port),
     ):
-        found = network.discover()
+        yield HostAddress(addresses[0], running.port)
+
+
+def test_discovery_finds_the_announced_server(announced_server: HostAddress) -> None:
+    found = network.discover(announced_server)
 
     assert network.judge_discovery(found).status is ProbeStatus.PASSED, found
-    assert {discovery.address.port for discovery in found if discovery.address} == {running.port}
+    assert {one.address.port for one in found if one.address} == {announced_server.port}
+    assert not any(one.search.host for one in found), "pytanie wprost jest już niepotrzebne"
+
+
+def test_a_straight_question_works_when_the_network_loses_the_others(
+    announced_server: HostAddress, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    ask = network._look_for_server
+
+    def ask_in_a_poor_network(search: network.Search) -> network.Discovery:
+        return ask(search) if search.host else network.Discovery(search, None, 0.0)
+
+    monkeypatch.setattr(network, "_look_for_server", ask_in_a_poor_network)
+
+    found = network.discover(announced_server)
+
+    assert found[-1].address is not None, found
+    assert found[-1].address.port == announced_server.port
+    assert "router albo telefon" in network.judge_discovery(found).summary
+
+
+def test_an_error_of_the_system_is_not_called_silence(monkeypatch: pytest.MonkeyPatch) -> None:
+    def refuse(*arguments: object, **options: object) -> None:
+        raise PermissionError(1, "Operation not permitted")
+
+    monkeypatch.setattr(network, "Zeroconf", refuse)
+
+    details = network.judge_discovery(network.discover()).details
+
+    assert len(details) == len(network.SEARCHES)
+    assert all(line.endswith("błąd: [Errno 1] Operation not permitted") for line in details)

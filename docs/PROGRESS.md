@@ -2,7 +2,7 @@
 
 Zakres, zadania i pliki każdego etapu opisuje `docs/SPEC.md`, sekcja 16. Tutaj zapisujemy tylko to, co jest zrobione i co ustalono.
 
-**Stan na 29.12.2026:** trwa etap 1. Aplikacja z ekranem prób, testy i budowanie są napisane. Zostały CI na GitHub oraz próby na telefonie i na Windows według `docs/spike.md`.
+**Stan na 29.12.2026:** etap 1 jest prawie skończony. Wszystkie obowiązkowe próby przeszły na telefonie, więc Flet zostaje. Został opis najważniejszego pliku własnymi słowami Michała.
 
 | Etap | Godziny | Kamień milowy | Stan |
 |---|---:|---|---|
@@ -29,9 +29,10 @@ Każdy etap wymaga kryteriów z listy poniżej oraz trzech rzeczy wspólnych:
 
 ### Etap 1. Fundamenty i próby techniczne
 
-- [ ] Próby 1, 2, 4, 6 i 9 przechodzą na telefonie
-- [ ] `docs/spike.md` zawiera wyniki wszystkich dziesięciu prób i decyzję o Flet
-- [ ] CI działa na Ubuntu i Windows, razem z testem startu aplikacji
+- [x] Próby 1, 2, 4, 6 i 9 przechodzą na telefonie
+- [x] `docs/spike.md` zawiera wyniki wszystkich dziesięciu prób i decyzję o Flet
+- [x] CI działa na Ubuntu i Windows, razem z testem startu aplikacji
+- [ ] Michał opisał własnymi słowami, jak działa `apps/client/screens/diagnostics.py`
 
 ### Etap 2. Baza i rdzeń
 
@@ -50,11 +51,15 @@ Każdy etap wymaga kryteriów z listy poniżej oraz trzech rzeczy wspólnych:
 - [ ] Michał używa aplikacji 7 dni z rzędu zamiast strony i nie traci żadnej odpowiedzi
 - [ ] Testy: 100 odpowiedzi wzorcowych, zgodność z biblioteką `fsrs`, import postępu na przykładowym pliku
 
+Do rozstrzygnięcia: czy wielkie ẞ wpisane zamiast ß jest błędem. Tak wyszło w próbie 9 na komputerze.
+
 ### Etap 5. Synchronizacja
 
 - [ ] Działa przykład z 20 ćwiczeniami na komputerze i 10 offline na telefonie
 - [ ] Przerwanie Wi-Fi w połowie wymiany niczego nie psuje
 - [ ] Testy: własności dla 3 urządzeń, zegar przesunięty o ±24 h, przerwane połączenie, zły token i certyfikat, różne wersje schematu
+
+Z próby 7: telefon nie znalazł komputera przez mDNS, chociaż połączenie po wpisaniu adresu działa. Wpisanie adresu musi być równie wygodne jak wykrywanie.
 
 ### Etap 6. Gramatyka
 
@@ -96,7 +101,7 @@ Pytania z `docs/SPEC.md`, sekcja 21.
 |---|---|
 | 1. Kolejność celów | tak, bez zmian |
 | 2. Czas na programowanie | 8–10 h tygodniowo |
-| 3. Sprzęt: karta graficzna, telefon, wersja Androida | 8–12 GB pamięci karty, więc model `qwen3.5:4b`; Android 17; modelu telefonu nie znamy |
+| 3. Sprzęt: karta graficzna, telefon, wersja Androida | 8–12 GB pamięci karty, więc model `qwen3.5:4b`; Android 17, Samsung SM-S921B |
 | 4. Repozytorium publiczne od początku? | tak, bez sekcji 19 specyfikacji; widoczność zmienia Michał w ustawieniach GitHub |
 | 5. Dostęp do repozytorium VectorMind | tak, tylko odczyt |
 | 6. Osoba do przeglądu treści | nie ma; zostają walidator, LanguageTool i przycisk „Zgłoś błąd” |
@@ -141,3 +146,4 @@ Plik ma 16 lekcji, 338 haseł i 176 ćwiczeń, tak jak podaje specyfikacja. Przy
 - **29.12.2026:** zapisano specyfikację bez sekcji 19, treść A1, `CLAUDE.md`, ADR 001–008 i ten plik. Zebrano odpowiedzi z sekcji 21, przejrzano VectorMind i przyjęto ADR 009.
 - **29.12.2026:** Michał zatwierdził plan etapu 1, razem ze stałym kluczem podpisu od pierwszego APK, nazwami `io.github.shaggymain.trasa` (Android) i `%APPDATA%\ShaggyMain\Trasa` (Windows) oraz pakietami `core` i `storage` już w etapie 1.
 - **29.12.2026:** napisano ekran dziesięciu prób z raportem do skopiowania, serwer prób, skrypt instalacji na telefonie, narzędzie do klucza podpisu, testy oraz workflow `ci.yml` i `build.yml`. Dodano pliki licencji z ADR 007 i opis w README.
+- **29.12.2026:** Michał sprawdził aplikację na telefonie i komputerze. Obowiązkowe próby przeszły na telefonie, więc Flet zostaje (ADR 001). Na prośbę Michała instalacja jest prosto z GitHub Releases, z instalatorem dla Windows (ADR 010), a próby 6 i 7 mówią, skąd wziąć adres i co blokuje wyszukiwanie.
