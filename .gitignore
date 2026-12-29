@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# Flet
+.flet/
+build/
+
+# Editors
+.idea/
+.vscode/
+
+# User data, keys and tokens never enter the repository (CLAUDE.md)
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.jks
+*.keystore
+*.key
+*.p12
+*.pem
+*.pfx
+.env
+.env.*
