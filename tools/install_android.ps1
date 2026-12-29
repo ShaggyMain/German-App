@@ -10,7 +10,7 @@ Bez parametrów pobiera najnowsze wydanie z GitHub, sprawdza sumę SHA-256 i uru
 powershell -ExecutionPolicy Bypass -File tools\install_android.ps1
 
 .EXAMPLE
-powershell -ExecutionPolicy Bypass -File tools\install_android.ps1 -Apk trasa-0.1.0.apk
+powershell -ExecutionPolicy Bypass -File tools\install_android.ps1 -Apk trasa.apk
 #>
 [CmdletBinding()]
 param(

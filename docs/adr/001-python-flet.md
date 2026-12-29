@@ -1,7 +1,7 @@
 # ADR 001: Python 3.13 i Flet 1.2 na Androida i Windows
 
-- Status: przyjęta 28.12.2026, do potwierdzenia po próbach w etapie 1
-- Źródło: `docs/SPEC.md`, sekcje 2, 5 i 16
+- Status: przyjęta 28.12.2026, potwierdzona próbami na telefonie 29.12.2026
+- Źródło: `docs/SPEC.md`, sekcje 2, 5 i 16; wyniki prób w `docs/spike.md`
 
 ## Problem
 
@@ -23,4 +23,5 @@ Cały kod piszemy w Pythonie 3.13, a interfejs budujemy we Flet 1.2. Wersje bibl
 - Jedna logika i jeden interfejs na obie platformy.
 - Flet 1.x jest młody: poradniki dla wersji 0.x nie działają, a start na telefonie jest wolniejszy niż w Kotlinie.
 - Powiadomienia mają w wersji 1.2.2 oficjalne rozszerzenie `flet-notifications`. Specyfikacja zakładała pakiet społeczności, wybór zapada w etapie 9.
-- Etap 1 sprawdza tę decyzję na prawdziwym telefonie, a wynik trafia do `docs/spike.md`. Jeśli Flet nie wystarczy, wymieniamy tylko `apps/client`. Ostateczna decyzja zapada po etapie 1, a nie później.
+- Etap 1 sprawdził tę decyzję na prawdziwym telefonie. Wszystkie pięć obowiązkowych prób przeszło, więc Flet zostaje, a plan awaryjny nie jest potrzebny.
+- Interfejs jest tylko w `apps/client`. Gdyby Flet kiedyś przestał wystarczać, `packages/core` i `packages/storage` zostają bez zmian.
