@@ -159,6 +159,10 @@ def _explain(error: OSError) -> NetworkProbeError:
         return NetworkProbeError(
             "Komputer odpowiada, ale serwer prób nie działa. Uruchom tools/probe_server.py."
         )
+    if isinstance(error, ConnectionError):
+        return NetworkProbeError(
+            "Komputer przerwał połączenie. Sprawdź numer portu i spróbuj jeszcze raz."
+        )
     if isinstance(error, PermissionError):
         return NetworkProbeError("System nie pozwala aplikacji łączyć się z siecią lokalną.")
     if error.errno in {errno.ENETUNREACH, errno.EHOSTUNREACH}:

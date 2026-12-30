@@ -3,7 +3,7 @@
 import socket
 import threading
 import time
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 
 import probe_server
 import pytest
@@ -86,18 +86,34 @@ def test_no_answer_ends_after_the_time_limit(monkeypatch: pytest.MonkeyPatch) ->
     assert time.monotonic() - started < 2
 
 
-def test_a_server_without_tls_is_recognised() -> None:
-    def answer(listener: socket.socket) -> None:
-        connection, _ = listener.accept()
-        with connection:
-            connection.recv(1024)
-            connection.sendall(b"HTTP/1.1 400 Bad Request\r\n\r\n")
+def answer_without_tls(listener: socket.socket) -> None:
+    connection, _ = listener.accept()
+    with connection, connection.makefile("rb") as stream:
+        # Read the whole first message. Closing with unread bytes resets the connection,
+        # and Windows then throws away the answer that the client has not read yet.
+        header = stream.read(5)
+        stream.read(int.from_bytes(header[3:]))
+        connection.sendall(b"HTTP/1.1 400 Bad Request\r\n\r\n")
 
-    with socket.create_server(("127.0.0.1", 0)) as plain:
-        thread = threading.Thread(target=answer, args=(plain,))
+
+def hang_up(listener: socket.socket) -> None:
+    connection, _ = listener.accept()
+    with connection:
+        connection.recv(1)  # the rest stays unread, so the system resets the connection
+
+
+@pytest.mark.parametrize(
+    ("server", "advice"),
+    [(answer_without_tls, "nie rozmawia przez HTTPS"), (hang_up, "przerwał połączenie")],
+)
+def test_another_program_on_the_port_is_recognised(
+    server: Callable[[socket.socket], None], advice: str
+) -> None:
+    with socket.create_server(("127.0.0.1", 0)) as listener:
+        thread = threading.Thread(target=server, args=(listener,))
         thread.start()
-        with pytest.raises(NetworkProbeError, match="nie rozmawia przez HTTPS"):
-            network.read_fingerprint(HostAddress("127.0.0.1", plain.getsockname()[1]))
+        with pytest.raises(NetworkProbeError, match=advice):
+            network.read_fingerprint(HostAddress("127.0.0.1", listener.getsockname()[1]))
         thread.join()
 
 
